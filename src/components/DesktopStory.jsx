@@ -1,7 +1,7 @@
 import { useId } from 'react';
 import board from '../data/desktop-story-artwork.json';
 import { asset } from '../data/assets';
-import { casualPhotos } from '../data/casual-photos';
+import { desktopCasualPhotos } from '../data/casual-photos';
 import { copy } from '../data/wedding';
 import { CasualPhotoOpening, PortraitPhoto } from './StoryCollage';
 
@@ -13,7 +13,7 @@ export default function DesktopStory() {
       <title id={`${id}-title`}>Our {copy.storyTitle} — những khoảnh khắc của chúng mình</title>
       <defs><clipPath id={ovalClip}><ellipse cx="219.5" cy="306" rx="129.5" ry="186" /></clipPath></defs>
       {board.elements.map((element, index) => <g key={index} transform={element.transform} data-desktop-casual-photo={element.slot}>
-        {element.kind === 'casual' && <CasualPhotoOpening photo={casualPhotos.find(photo => photo.asset === element.photoAsset)} index={element.slot - 1} />}
+        {element.kind === 'casual' && <CasualPhotoOpening photo={desktopCasualPhotos.find(photo => photo.asset === element.photoAsset)} index={element.slot - 1} />}
         {element.kind === 'portrait' && (element.asset === 'ovalPortraitFrame'
           ? <PortraitPhoto assetKey={element.photoAsset} x="90" y="120" width="259" height="372" clipPath={`url(#${ovalClip})`} />
           : <PortraitPhoto assetKey={element.photoAsset} x="51" y="46" width="222" height="383" />)}

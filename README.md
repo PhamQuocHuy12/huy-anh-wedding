@@ -73,6 +73,7 @@ public/assets/
     casual-02.jpg
     casual-03.jpg
     casual-04.jpg
+    casual-05.jpg
   reference/
     collage-preview.webp
   backgrounds/

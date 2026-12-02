@@ -1,6 +1,6 @@
 # Replace the website photos
 
-The eight active photos are in `public/assets/photos/`. Replace a file with your own JPG image using the same filename. The website will keep its frame and layout. Refresh the browser after replacing a file.
+The nine active photos are in `public/assets/photos/`. Replace a file with your own JPG image using the same filename. The website will keep its frame and layout. Refresh the browser after replacing a file.
 
 | Filename | Where it appears |
 | --- | --- |
@@ -11,7 +11,8 @@ The eight active photos are in `public/assets/photos/`. Replace a file with your
 | `casual-01.jpg` | Mobile: top left. Desktop: first Polaroid |
 | `casual-02.jpg` | Mobile: top right. Desktop: second Polaroid |
 | `casual-03.jpg` | Mobile: bottom left. Desktop: third Polaroid |
-| `casual-04.jpg` | Mobile: bottom right. Desktop: fourth and fifth Polaroids |
+| `casual-04.jpg` | Mobile: bottom right. Desktop: fourth Polaroid |
+| `casual-05.jpg` | Desktop only: fifth Polaroid |
 
 ## Adjust a casual photo's crop
 
@@ -23,7 +24,7 @@ Edit `src/data/casual-photos.js`. Each row corresponds to one numbered photo and
 - `rotation`: tilts the entire paper frame on mobile.
 - `x` and `y`: position the frame in the mobile collage. Leave these unchanged when just replacing photos.
 
-Desktop frame positions are in `src/data/desktop-story-artwork.json`, measured from `Page 1.pdf`. The final Polaroid repeats `casual-04.jpg`, as in the reference. Change a slot's `photoAsset` to another casual photo key to use a different image. Crop settings remain shared between desktop and mobile.
+Desktop frame positions are in `src/data/desktop-story-artwork.json`, measured from `Page 1.pdf`. The final Polaroid uses `casual-05.jpg`; its crop is in `desktopCasualPhotos` in `src/data/casual-photos.js`. Change a slot's `photoAsset` to another casual photo key to use a different image. The first four crop settings remain shared between desktop and mobile.
 
 Wedding portrait crops are in `src/data/photo-crops.js`. Their `position` setting is shared by the desktop invitation, mobile invitation, and story portraits. Photos fill their openings without stretching; the original JPGs remain unchanged.
 

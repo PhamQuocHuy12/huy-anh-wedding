@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { casualPhotos } from '../src/data/casual-photos.js';
+import { desktopCasualPhotos } from '../src/data/casual-photos.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const manifest = JSON.parse(readFileSync(join(root, 'src/data/asset-manifest.json')));
@@ -13,9 +13,9 @@ for (const element of desktopStory.elements) {
   for (const key of [element.asset, element.photoAsset].filter(Boolean)) {
     if (!manifest[key]) problems.push(`Unknown desktop story asset ${key}`);
   }
-  if (element.kind === 'casual' && !casualPhotos.some(photo => photo.asset === element.photoAsset)) problems.push(`Missing crop for desktop photo ${element.photoAsset}`);
+  if (element.kind === 'casual' && !desktopCasualPhotos.some(photo => photo.asset === element.photoAsset)) problems.push(`Missing crop for desktop photo ${element.photoAsset}`);
 }
-for (const photo of casualPhotos) {
+for (const photo of desktopCasualPhotos) {
   if (!manifest[photo.asset]) problems.push(`Unknown casual photo asset ${photo.asset}`);
 }
 for (const [name, path] of Object.entries(manifest)) {
