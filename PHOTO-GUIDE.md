@@ -2,6 +2,8 @@
 
 The nine active photos are in `public/assets/photos/`. Replace a file with your own JPG image using the same filename. The website will keep its frame and layout. Refresh the browser after replacing a file.
 
+Commit and push the replaced file to update the live site. Each production build adds a content version to image URLs, so browsers request the new photo instead of keeping the previous one in their cache. The filenames stay the same.
+
 | Filename | Where it appears |
 | --- | --- |
 | `wedding-01.jpg` | Couple portrait on the main invitation |

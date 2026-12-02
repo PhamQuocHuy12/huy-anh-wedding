@@ -6,5 +6,6 @@ export const assets = manifest;
 export function asset(key) {
   const path = assets[key];
   if (!path) throw new Error(`Unknown asset: ${key}`);
-  return `${import.meta.env.BASE_URL}${path}`;
+  const version = __ASSET_VERSIONS__[key];
+  return `${import.meta.env.BASE_URL}${path}${version ? `?v=${version}` : ''}`;
 }
