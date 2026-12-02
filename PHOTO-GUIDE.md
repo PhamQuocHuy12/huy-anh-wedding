@@ -8,10 +8,10 @@ The eight active photos are in `public/assets/photos/`. Replace a file with your
 | `wedding-02.jpg` | Portrait on the main invitation and in the Love Story lace frame |
 | `wedding-03.jpg` | Seated portrait on the main invitation |
 | `wedding-04.jpg` | Love Story oval portrait |
-| `casual-01.jpg` | Love Story casual grid: top left |
-| `casual-02.jpg` | Love Story casual grid: top right |
-| `casual-03.jpg` | Love Story casual grid: bottom left |
-| `casual-04.jpg` | Love Story casual grid: bottom right |
+| `casual-01.jpg` | Mobile: top left. Desktop: first Polaroid |
+| `casual-02.jpg` | Mobile: top right. Desktop: second Polaroid |
+| `casual-03.jpg` | Mobile: bottom left. Desktop: third Polaroid |
+| `casual-04.jpg` | Mobile: bottom right. Desktop: fourth and fifth Polaroids |
 
 ## Adjust a casual photo's crop
 
@@ -20,8 +20,10 @@ Edit `src/data/casual-photos.js`. Each row corresponds to one numbered photo and
 - `position`: the horizontal and vertical focus, using CSS `object-position`. For example, `50% 22%` keeps the crop centered horizontally and shows more of the upper part of the image.
 - `zoom`: enlarges the photo inside the opening. `1` fills the opening; `1.25` brings the couple closer.
 - `imageRotation`: rotates the photograph inside its frame. The current JPGs use `0`; the browser handles their EXIF orientation automatically.
-- `rotation`: tilts the entire paper frame.
-- `x` and `y`: position the frame in the collage. Leave these unchanged when just replacing photos.
+- `rotation`: tilts the entire paper frame on mobile.
+- `x` and `y`: position the frame in the mobile collage. Leave these unchanged when just replacing photos.
+
+Desktop frame positions are in `src/data/desktop-story-artwork.json`, measured from `Page 1.pdf`. The final Polaroid repeats `casual-04.jpg`, as in the reference. Change a slot's `photoAsset` to another casual photo key to use a different image. Crop settings remain shared between desktop and mobile.
 
 Wedding portrait crops are in `src/data/photo-crops.js`. Their `position` setting is shared by the desktop invitation, mobile invitation, and story portraits. Photos fill their openings without stretching; the original JPGs remain unchanged.
 

@@ -7,7 +7,14 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const manifest = JSON.parse(readFileSync(join(root, 'src/data/asset-manifest.json')));
 const artwork = JSON.parse(readFileSync(join(root, 'src/data/artwork.json')));
 const mobile = JSON.parse(readFileSync(join(root, 'src/data/mobile-artwork.json')));
+const desktopStory = JSON.parse(readFileSync(join(root, 'src/data/desktop-story-artwork.json')));
 const problems = [];
+for (const element of desktopStory.elements) {
+  for (const key of [element.asset, element.photoAsset].filter(Boolean)) {
+    if (!manifest[key]) problems.push(`Unknown desktop story asset ${key}`);
+  }
+  if (element.kind === 'casual' && !casualPhotos.some(photo => photo.asset === element.photoAsset)) problems.push(`Missing crop for desktop photo ${element.photoAsset}`);
+}
 for (const photo of casualPhotos) {
   if (!manifest[photo.asset]) problems.push(`Unknown casual photo asset ${photo.asset}`);
 }

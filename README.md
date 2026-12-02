@@ -2,6 +2,8 @@
 
 A standalone **React + Vite** website with the desktop invitation and a mobile composition matching the latest Canva export, `Mobile Main Menu (3).pdf`. Includes local artwork, Vietnamese fonts, music, photo viewer, countdown, and RSVP preview.
 
+The desktop Love Story gallery follows `Page 1.pdf`: a centered title, two formal portraits, and five Polaroids. Mobile keeps its four-photo collage. Story paragraphs and the subtitle have been removed from both views.
+
 Live website: [Quốc Huy & Đinh Ánh](https://PhamQuocHuy12.github.io/huy-anh-wedding/).
 
 Repository: [PhamQuocHuy12/huy-anh-wedding](https://github.com/PhamQuocHuy12/huy-anh-wedding). Push changes to `main` to deploy updates automatically through GitHub Actions.
@@ -54,7 +56,7 @@ Edit **`src/data/wedding.js`**:
 | `music`, `waxSeal` | Music and monogram asset keys |
 | `copy` | Cover introduction, invitation wording and page headings |
 
-The existing story and dress-code paragraphs are in `src/data/original-copy.json`, imported by `wedding.js`. Edit that readable JSON to replace the template story. Header dates and the countdown derive from the configured wedding date. The lunar date is not converted automatically. If you change names, update the cover introduction and monogram image as appropriate. `index.html` contains fallback title/description text; React updates the displayed title from the config.
+The dress-code paragraph is in `src/data/original-copy.json`, imported by `wedding.js`. Header dates and the countdown derive from the configured wedding date. The lunar date is not converted automatically. If you change names, update the cover introduction and monogram image as appropriate. `index.html` contains fallback title/description text; React updates the displayed title from the config.
 
 ## Update photos and other assets
 

@@ -7,23 +7,27 @@ import { weddingPhotoStyle } from '../data/photo-crops';
 // and place the photo inside its actual opening, with a small underlap.
 const opening = { x: 41.5, y: 54, width: 234, height: 238 };
 
-function CasualPhoto({ photo, index }) {
+export function CasualPhotoOpening({ photo, index }) {
   const quarterTurn = Math.abs(photo.imageRotation) % 180 === 90;
   const width = quarterTurn ? opening.height : opening.width;
   const height = quarterTurn ? opening.width : opening.height;
-  return <g data-casual-photo={index + 1} transform={`translate(${photo.x} ${photo.y}) rotate(${photo.rotation} 105 125)`}>
-    <svg width="210" height="250" viewBox="20 31 274 326" overflow="hidden">
-    <foreignObject x={opening.x} y={opening.y} width={opening.width} height={opening.height}>
+  return <foreignObject x={opening.x} y={opening.y} width={opening.width} height={opening.height}>
       <div xmlns="http://www.w3.org/1999/xhtml" style={{ position: 'relative', width: '100%', height: '100%', overflow: 'hidden' }}>
         <img src={asset(photo.asset)} alt={`Khoảnh khắc đời thường ${index + 1}`} draggable={false} style={{ position: 'absolute', left: (opening.width - width) / 2, top: (opening.height - height) / 2, width, height, maxWidth: 'none', objectFit: 'cover', objectPosition: photo.position, transformOrigin: photo.position, transform: `rotate(${photo.imageRotation}deg) scale(${photo.zoom || 1})` }} />
       </div>
-    </foreignObject>
+    </foreignObject>;
+}
+
+function CasualPhoto({ photo, index }) {
+  return <g data-casual-photo={index + 1} transform={`translate(${photo.x} ${photo.y}) rotate(${photo.rotation} 105 125)`}>
+    <svg width="210" height="250" viewBox="20 31 274 326" overflow="hidden">
+    <CasualPhotoOpening photo={photo} index={index} />
     <image href={asset('instantPhotoFrame')} width="324" height="396" />
     </svg>
   </g>;
 }
 
-function PortraitPhoto({ assetKey, ...geometry }) {
+export function PortraitPhoto({ assetKey, ...geometry }) {
   return <foreignObject {...geometry}>
     <div xmlns="http://www.w3.org/1999/xhtml" style={{ position: 'relative', width: '100%', height: '100%', overflow: 'hidden' }}>
       <img src={asset(assetKey)} alt="" draggable={false} style={{ position: 'absolute', maxWidth: 'none', ...weddingPhotoStyle(assetKey) }} />

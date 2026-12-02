@@ -22,8 +22,6 @@ export const wedding = {
     'photo-two': 'weddingPhoto3',
     'photo-three': 'weddingPhoto2',
   },
-  storyParagraphs: originalCopy.storyParagraphs,
-  storySubtitle: originalCopy.storySubtitle,
   dresscodeBody: originalCopy.dresscodeBody,
 };
 
@@ -48,8 +46,6 @@ export const copy = {
   ceremonyDescriptionTitle: 'HÔN LỄ CỦA CHÚNG MÌNH',
   ceremonyDescription: `Hôn lễ sẽ được tổ chức tại ${wedding.venue}. Hẹn gặp bạn lúc ${wedding.time}, ${dateText.weekday}, ngày ${dateText.dashed} tại ${wedding.address}.`,
   storyTitle: 'Love Story',
-  storySubtitle: wedding.storySubtitle,
-  storyBody: wedding.storyParagraphs.join('\n'),
   dresscodeTitle: 'DRESSCODE',
   dresscodeBody: wedding.dresscodeBody,
   countdownNote: 'THIỆP CƯỚI SẼ SỚM ĐƯỢC GỬI ĐẾN BẠN\nHẸN BẠN TRONG NGÀY VUI CỦA CHÚNG MÌNH NHÉ',

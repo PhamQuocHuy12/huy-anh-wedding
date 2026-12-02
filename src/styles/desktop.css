@@ -1,5 +1,20 @@
 /* Full-width desktop pages and the original RSVP frame around a flowing form. */
+.desktop-story{
+  display:none}
+
 @media(min-width:901px){
+
+  .desktop-story{
+  display:block;
+  width:100%;
+  overflow:hidden;
+  background:#f2dfe0}
+
+  .desktop-story>svg{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:1024.5/639}
   
   .view:not(.cover){
   padding:0 0 104px}

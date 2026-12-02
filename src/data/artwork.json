@@ -1214,56 +1214,6 @@
     },
     "nodes": [
       {
-        "id": "story-body",
-        "left": 613.6111064881388,
-        "top": 343.4403362091575,
-        "width": 668.9888935118613,
-        "height": 392.48,
-        "rotation": 0,
-        "opacity": 1,
-        "kind": "text",
-        "regions": [
-          {
-            "text": "Tụi mình quen nhau khi cùng làm một dự án ở công ty. Em nhớ anh là chàng thiết kế hài hước, chạy mô tô trông hơi “làm màu”. Anh thì nhớ em là cô nàng marketing lúc nào cũng dư năng lượng, ồn ào.\nThấy anh “làm màu” vậy mà em lại là người “cầm cưa” trước. Mãi đến một chuyến công tác xa, anh mới chịu ngỏ lời.\nCó lần anh bảo “Dù bé có biến thành bất cứ con gì, anh vẫn sẽ yêu bé.” Em nhớ mãi câu đó. Ngày thường, anh cứ động viên em làm điều mình thích. Còn em thì thích nấu những món anh thích, đợi anh về ăn cùng.\nĐúng sinh nhật em, anh cầu hôn. Vậy là lần này anh chủ động, còn em chỉ việc gật đầu. Sắp tới, tụi mình sẽ về chung một nhà.\nHẹn gặp bạn trong ngày cưới của tụi mình nhé♡\n",
-            "fontFamily": "CormorantGaramond",
-            "fontSize": 16,
-            "fontWeight": "normal",
-            "fontStyle": "normal",
-            "color": "#a44f5c",
-            "textDecoration": "none"
-          }
-        ],
-        "align": "left",
-        "letterSpacing": 0.116,
-        "lineHeight": 2.17,
-        "contentKey": "storyBody"
-      },
-      {
-        "id": "story-subtitle",
-        "left": 613.6111064881388,
-        "top": 286.056271450299,
-        "width": 566.5436202642031,
-        "height": 18.639954,
-        "rotation": 0,
-        "opacity": 1,
-        "kind": "text",
-        "regions": [
-          {
-            "text": "TỪ ĐỒNG NGHIỆP BẤT ỔN, ĐẾN MỘT ĐỜI THƯƠNG NHAU ",
-            "fontFamily": "CormorantGaramond",
-            "fontSize": 16.0001,
-            "fontWeight": "bold",
-            "fontStyle": "normal",
-            "color": "#a44f5c",
-            "textDecoration": "none"
-          }
-        ],
-        "align": "left",
-        "letterSpacing": 0.116,
-        "lineHeight": 1.18,
-        "contentKey": "storySubtitle"
-      },
-      {
         "id": "story-title",
         "left": 683,
         "top": 138.06182269205698,

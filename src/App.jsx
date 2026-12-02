@@ -6,6 +6,7 @@ import Artwork from './components/Artwork';
 import MobileCollage from './components/MobileCollage';
 import { MobileCover, MobileDetails } from './components/MobilePages';
 import WeddingDetails from './components/WeddingDetails';
+import DesktopStory from './components/DesktopStory';
 import { RsvpPage } from './components/RsvpForm';
 
 function PhotoDialog({ selected, onClose }) {
@@ -73,7 +74,7 @@ export default function App() {
         <Artwork name="invitation" controls={controls} /><MobileCollage controls={controls} />
       </section>
       <section className="view details" hidden={route !== 'details'} data-route-view="details" tabIndex={-1} aria-label="Câu chuyện và thông tin buổi lễ">
-        <Artwork name="story" controls={controls} /><Artwork name="dresscode" controls={controls} /><Artwork name="countdown" controls={controls} /><WeddingDetails /><MobileDetails />
+        <DesktopStory /><Artwork name="dresscode" controls={controls} /><Artwork name="countdown" controls={controls} /><WeddingDetails /><MobileDetails />
       </section>
       <section className="view rsvp" hidden={route !== 'rsvp'} data-route-view="rsvp" tabIndex={-1} aria-label="Xác nhận tham dự RSVP"><RsvpPage /></section>
     </main>

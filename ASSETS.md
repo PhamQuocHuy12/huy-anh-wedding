@@ -4,6 +4,8 @@ The manifest in `src/data/asset-manifest.json` is the runtime source of truth. P
 
 For photo replacement, start with [PHOTO-GUIDE.md](PHOTO-GUIDE.md). Active photographs use the generic filenames `wedding-01.jpg` through `wedding-04.jpg` and `casual-01.jpg` through `casual-04.jpg`.
 
+The desktop gallery also uses `cupid-kitten.webp` and `kiss-sticker.webp`, extracted with transparency from `Page 1.pdf`, plus the original `bunny-heart-sticker.webp` decoration. The mobile gallery is unchanged.
+
 ## Source and quality
 
 The five-page Canva PDF preserved 89 separate embedded image objects. They are archived without artificial enlargement in `output/canva-embedded-assets.zip`. This archive contains images, not a complete editable Canva design, fonts, or audio.

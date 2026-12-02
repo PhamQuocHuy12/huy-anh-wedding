@@ -1,0 +1,110 @@
+{
+  "source": "Page 1.pdf",
+  "width": 1024.5,
+  "height": 639,
+  "elements": [
+    {
+      "asset": "storyBlushPaper",
+      "width": 1080,
+      "height": 1920,
+      "transform": "matrix(1.44791661 -0.00000000 -0.00000000 1.44804681 -269.78626876 -895.07339371)",
+      "kind": "image"
+    },
+    {
+      "asset": "pinkLily",
+      "width": 720,
+      "height": 1019,
+      "transform": "matrix(-0.52888010 -0.11699818 -0.11684804 0.52820142 1019.06199674 -2.41047090)",
+      "kind": "image"
+    },
+    {
+      "asset": "instantPhotoFrame",
+      "width": 324,
+      "height": 396,
+      "transform": "matrix(0.43702915 -0.13408830 0.13401114 0.43677770 216.12087179 466.96256634)",
+      "kind": "casual",
+      "slot": 2,
+      "photoAsset": "casualPhoto2"
+    },
+    {
+      "asset": "instantPhotoFrame",
+      "width": 324,
+      "height": 396,
+      "transform": "matrix(0.44454665 0.05253197 -0.05253197 0.44454665 651.65991765 436.58740681)",
+      "kind": "casual",
+      "slot": 4,
+      "photoAsset": "casualPhoto4"
+    },
+    {
+      "asset": "instantPhotoFrame",
+      "width": 324,
+      "height": 396,
+      "transform": "matrix(0.47046181 -0.07252459 0.07246298 0.47006209 427.36548019 440.43436425)",
+      "kind": "casual",
+      "slot": 3,
+      "photoAsset": "casualPhoto3"
+    },
+    {
+      "asset": "lacePortraitFrame",
+      "width": 320,
+      "height": 480,
+      "transform": "matrix(0.52968748 -0.00000000 -0.00000000 0.52968748 260.94661073 165.43743411)",
+      "kind": "portrait",
+      "photoAsset": "weddingPhoto2"
+    },
+    {
+      "asset": "instantPhotoFrame",
+      "width": 324,
+      "height": 396,
+      "transform": "matrix(0.48330497 0.07033622 -0.07030730 0.48310619 40.33122636 430.02627028)",
+      "kind": "casual",
+      "slot": 1,
+      "photoAsset": "casualPhoto1"
+    },
+    {
+      "asset": "kissSticker",
+      "width": 120,
+      "height": 120,
+      "transform": "matrix(0.18837815 0.03116455 -0.03116455 0.18837815 134.07368691 592.48587335)",
+      "kind": "image"
+    },
+    {
+      "asset": "ovalPortraitFrame",
+      "width": 441,
+      "height": 576,
+      "transform": "matrix(0.52860422 -0.00000000 -0.00000000 0.52767840 510.97269355 137.59085207)",
+      "kind": "portrait",
+      "photoAsset": "weddingPhoto4"
+    },
+    {
+      "asset": "blossomSpray",
+      "width": 260,
+      "height": 260,
+      "transform": "matrix(0.40248961 0.09032366 -0.09032366 0.40248961 405.93093325 159.82122314)",
+      "kind": "image"
+    },
+    {
+      "asset": "bunnyHeartStickerOriginal",
+      "width": 197,
+      "height": 202,
+      "transform": "matrix(0.37398887 0.19675779 -0.19707371 0.37458936 323.81146579 12.31048289)",
+      "kind": "image"
+    },
+    {
+      "asset": "cupidKitten",
+      "width": 269,
+      "height": 360,
+      "transform": "matrix(0.34293679 -0.00000000 -0.00000000 0.34166665 648.51184498 59.87651291)",
+      "kind": "image"
+    },
+    {
+      "asset": "instantPhotoFrame",
+      "width": 324,
+      "height": 396,
+      "transform": "matrix(0.44672990 -0.09887781 0.09887781 0.44672990 844.03279235 457.17146195)",
+      "kind": "casual",
+      "slot": 5,
+      "photoAsset": "casualPhoto4"
+    }
+  ]
+}

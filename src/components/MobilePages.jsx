@@ -23,9 +23,8 @@ export function MobileDetails() {
   return <div className="mobile-details">
     <WeddingDetails />
     <section className="mobile-story">
-      <p className="our">OUR</p><h1>{copy.storyTitle}</h1><h2>{copy.storySubtitle}</h2>
+      <p className="our">OUR</p><h1>{copy.storyTitle}</h1>
       <StoryCollage className="collage-small" />
-      <div className="story-copy">{wedding.storyParagraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}</div>
     </section>
     <section className="mobile-dress">
       <img src={asset('happilyEverAfterBunnies')} alt="Happily Ever After" />
