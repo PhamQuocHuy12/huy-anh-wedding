@@ -1,0 +1,1529 @@
+{
+  "cover": {
+    "width": 1366,
+    "height": 768,
+    "backgroundColor": "#ffffff",
+    "background": {
+      "asset": "coverIvoryDrapery",
+      "crop": {
+        "top": -126.11562500000002,
+        "left": 0,
+        "width": 1366,
+        "height": 1020.23125,
+        "rotation": 0
+      },
+      "flipX": false,
+      "flipY": false
+    },
+    "nodes": [
+      {
+        "id": "cover-envelope",
+        "left": 456.408758128813,
+        "top": 221.3739726056939,
+        "width": 442.55544300769975,
+        "height": 336.06382772944323,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "oliveEnvelopeClosed",
+        "crop": {
+          "top": -320.28301881463545,
+          "left": -173.77827809167292,
+          "width": 712.8247869238725,
+          "height": 712.8247869238725,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "cover-wax-seal",
+        "left": 613.3851276138327,
+        "top": 368.76743235823636,
+        "width": 117.4458468479617,
+        "height": 91.76340031038708,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "huyAnhWaxSeal",
+        "crop": {
+          "top": -11.371728117278451,
+          "left": -3.552713678800501e-14,
+          "width": 117.44584684796173,
+          "height": 117.44584684796173,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "cover-burgundyCallaLily-3",
+        "left": 653.1237871069899,
+        "top": 557.2419060312972,
+        "width": 59.75242578602028,
+        "height": 195.9095927410501,
+        "rotation": 90,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "burgundyCallaLily",
+        "crop": {
+          "top": 2.842170943040401e-14,
+          "left": 0,
+          "width": 59.75242578602028,
+          "height": 195.9095927410501,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "cover-burgundyCallaLily-4",
+        "left": 628.4101739073353,
+        "top": 577.0760887279372,
+        "width": 43.51281475404307,
+        "height": 122.75919014705703,
+        "rotation": 70.52335299760364,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "burgundyCallaLily",
+        "crop": {
+          "top": 1.1368683772161603e-13,
+          "left": 4.973799150320701e-14,
+          "width": 43.51281475404307,
+          "height": 142.6649664066986,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "cover-open-label",
+        "left": 461.3075938946614,
+        "top": 576.065569529565,
+        "width": 432.7577714760029,
+        "height": 21.413318,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "CLICK TO OPEN",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 18.6667,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#496032",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.116,
+        "lineHeight": 1.18
+      },
+      {
+        "id": "cover-names",
+        "left": 229.4979563049178,
+        "top": 123.69389060569391,
+        "width": 826.8057385595962,
+        "height": 61.680082,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "Quốc Huy & Đinh Ánh",
+            "fontFamily": "GreatVibes",
+            "fontSize": 51.9998,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.116,
+        "lineHeight": 1.18,
+        "contentKey": "coverNames"
+      },
+      {
+        "id": "cover-intro",
+        "left": 486.4989796326629,
+        "top": 66.28057260569392,
+        "width": 382.375,
+        "height": 21.413318,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "MỘT LÁ THƯ NHỎ TỪ HUY & ÁNH",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 18.6667,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#4e542a",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.116,
+        "lineHeight": 1.18,
+        "contentKey": "coverIntro"
+      },
+      {
+        "id": "cover-date",
+        "kind": "text",
+        "contentKey": "coverDate",
+        "regions": [
+          {
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 22,
+            "color": "#4e542a",
+            "text": ""
+          }
+        ],
+        "left": 383,
+        "top": 192,
+        "width": 600,
+        "height": 30,
+        "rotation": 0,
+        "opacity": 1,
+        "align": "center",
+        "lineHeight": 1.3,
+        "letterSpacing": 0.04
+      },
+      {
+        "id": "cover-open",
+        "kind": "action",
+        "action": "open",
+        "label": "Mở lá thư",
+        "left": 450,
+        "top": 215,
+        "width": 455,
+        "height": 390,
+        "rotation": 0,
+        "opacity": 1
+      }
+    ]
+  },
+  "invitation": {
+    "width": 1366,
+    "height": 1525,
+    "backgroundColor": "#ffffff",
+    "background": {
+      "asset": "invitationVintageFloral",
+      "crop": {
+        "top": 0,
+        "left": -646.1666666666665,
+        "width": 2658.333333333333,
+        "height": 1595,
+        "rotation": 0
+      },
+      "flipX": false,
+      "flipY": false
+    },
+    "nodes": [
+      {
+        "id": "envelope-back",
+        "left": 323.82661613185115,
+        "top": 73.93439215318716,
+        "width": 514.8573796228044,
+        "height": 617.347208028631,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "oliveEnvelopeOpenBack",
+        "crop": {
+          "top": -22.585634082871312,
+          "left": -119.25799911713025,
+          "width": 794.0956214580368,
+          "height": 794.0956214580368,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "envelope-floral-insert",
+        "left": 323.826616131851,
+        "top": 108.25017546516986,
+        "width": 511.54576847016193,
+        "height": 426.52379860468267,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "envelopeFloralInsert",
+        "crop": {
+          "top": 8.718659599352488,
+          "left": -80.55660388201322,
+          "width": 672.6589762388581,
+          "height": 409.0864794268975,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false,
+        "shape": "diamond"
+      },
+      {
+        "id": "envelope-orchid",
+        "left": 209.14335850721125,
+        "top": 175.8181694797626,
+        "width": 192.10098834023938,
+        "height": 370.87743813571905,
+        "rotation": -3.094179476470538,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "hangingOrchidSprig",
+        "crop": {
+          "top": 0,
+          "left": -81.86958915867756,
+          "width": 370.87743813571905,
+          "height": 370.87743813571905,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "envelope-pink-card",
+        "left": 420.7949407242139,
+        "top": 100.52514619801335,
+        "width": 307.0072027319458,
+        "height": 449.8647596077115,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "pinkInvitationOval",
+        "crop": {
+          "top": -2.842170943040401e-14,
+          "left": -23.93146859859607,
+          "width": 354.87013992913785,
+          "height": 449.8557616221273,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false,
+        "shape": "ellipse"
+      },
+      {
+        "id": "envelope-oval-frame",
+        "left": 392.5328835502826,
+        "top": 87.07319245498243,
+        "width": 377.755404725212,
+        "height": 464.5366284259075,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "oliveOrnateOvalFrame",
+        "crop": {
+          "top": -104.75051116302126,
+          "left": 0,
+          "width": 377.755404725212,
+          "height": 671.5651639559327,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "envelope-side-flower",
+        "left": 646.680825820316,
+        "top": 109.46573660004773,
+        "width": 162.24263527168722,
+        "height": 162.24263527168722,
+        "rotation": -19.461384644638972,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "pinkFlowerLarge",
+        "crop": {
+          "top": 0,
+          "left": 0,
+          "width": 162.24263527168722,
+          "height": 162.24263527168722,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "envelope-top-flowers",
+        "left": 509.59943107644676,
+        "top": 44.95683345486347,
+        "width": 180.60883789099688,
+        "height": 180.0891002280012,
+        "rotation": -19.461384644638972,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "pinkFlowerCluster",
+        "crop": {
+          "top": 0,
+          "left": 0,
+          "width": 180.60883789099688,
+          "height": 180.0891002280012,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "envelope-bubble-left",
+        "left": 509.848363079337,
+        "top": 116.57877241897064,
+        "width": 43.31334951982371,
+        "height": 40.234256209114925,
+        "rotation": -19.461384644638972,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "iridescentBubble",
+        "crop": {
+          "top": -10.703181316805008,
+          "left": -9.728952437205894,
+          "width": 63.054955446943936,
+          "height": 63.054955446943936,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "envelope-bubble-right",
+        "left": 695.7489238201,
+        "top": 214.66251325915692,
+        "width": 40.05764725960155,
+        "height": 37.20999786081009,
+        "rotation": -19.461384644638972,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "iridescentBubble",
+        "crop": {
+          "top": -9.898663264264606,
+          "left": -8.99766352072741,
+          "width": 58.315350608189384,
+          "height": 58.315350608189384,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "envelope-front",
+        "left": 301.443405675231,
+        "top": 314.7603768968671,
+        "width": 539.5509760683437,
+        "height": 369.76952541430705,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "oliveEnvelopeFront",
+        "crop": {
+          "top": -217.2203853956066,
+          "left": -54.92929285865913,
+          "width": 656.8999199027525,
+          "height": 656.8999199027525,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "envelope-wax-seal",
+        "left": 537.1572538713533,
+        "top": 444.4006743020574,
+        "width": 84.73448073726973,
+        "height": 66.2051854932988,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "huyAnhWaxSeal",
+        "crop": {
+          "top": -8.20444062488126,
+          "left": -2.718273542119281e-14,
+          "width": 84.73448073726976,
+          "height": 84.73448073726976,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "vinyl-disc",
+        "left": 117.01228648333574,
+        "top": 487.65396334057766,
+        "width": 337.71868930052005,
+        "height": 337.71868930052005,
+        "rotation": -60.92402447306596,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "vinylRecord",
+        "crop": {
+          "top": 0,
+          "left": 0,
+          "width": 337.71868930052005,
+          "height": 337.71868930052005,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "record-label",
+        "kind": "recordLabel",
+        "left": 117,
+        "top": 488,
+        "width": 338,
+        "height": 338,
+        "rotation": 0,
+        "opacity": 1
+      },
+      {
+        "id": "record-play",
+        "left": 206.94098643325543,
+        "top": 579.889286287019,
+        "width": 147.47007105166264,
+        "height": 147.47007105166264,
+        "rotation": 40.750193660279095,
+        "opacity": 1,
+        "kind": "musicButton"
+      },
+      {
+        "id": "invitation-pinkLily-15",
+        "left": 589.9028952335923,
+        "top": 526.326156465552,
+        "width": 346.02053095477333,
+        "height": 489.4413665765546,
+        "rotation": -48.5602538165176,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "pinkLily",
+        "crop": {
+          "top": -292.9087143261439,
+          "left": -168.06385418550914,
+          "width": 672.8524059588817,
+          "height": 951.8690093140679,
+          "rotation": 0
+        },
+        "flipX": true,
+        "flipY": false
+      },
+      {
+        "id": "invitation-pinkLily-16",
+        "left": 637.6097192053774,
+        "top": 642.4851377325402,
+        "width": 402.1485530985564,
+        "height": 568.8336956545161,
+        "rotation": -23.397485707537477,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "pinkLily",
+        "crop": {
+          "top": -340.42146381080863,
+          "left": -195.32550742690813,
+          "width": 781.995856600237,
+          "height": 1106.271768842068,
+          "rotation": 0
+        },
+        "flipX": true,
+        "flipY": false
+      },
+      {
+        "id": "invitation-pinkLily-17",
+        "left": 686.8326506668828,
+        "top": 418.8246686286743,
+        "width": 450.83232686712705,
+        "height": 637.6962359715455,
+        "rotation": 36.58871748511653,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "pinkLily",
+        "crop": {
+          "top": -381.6326068136518,
+          "left": -218.971453039629,
+          "width": 876.6636331652702,
+          "height": 1240.196121188711,
+          "rotation": 0
+        },
+        "flipX": true,
+        "flipY": false
+      },
+      {
+        "id": "ceremony-pink-card",
+        "left": 338.8637052210006,
+        "top": 693.1678842098979,
+        "width": 446.9103445035171,
+        "height": 566.5585685115478,
+        "rotation": -23.08680801910781,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "pinkCeremonyCard",
+        "crop": {
+          "top": -5.635702104260227e-14,
+          "left": 0,
+          "width": 446.9103445035171,
+          "height": 566.558568511548,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "ceremony-bow-frame",
+        "left": 270.15203013462695,
+        "top": 589.7640785729116,
+        "width": 542.0950349761384,
+        "height": 674.2758139737726,
+        "rotation": -23.08680801910781,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "ribbonBowFrame",
+        "crop": {
+          "top": 0,
+          "left": -30.818053731332654,
+          "width": 603.7311424388037,
+          "height": 674.2758139737726,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "ceremony-title",
+        "left": 403.0489310702854,
+        "top": 814.5052448779496,
+        "width": 271.2325745203742,
+        "height": 159.28083581571906,
+        "rotation": -27.038792176019122,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "Thông tin\nbuổi lễ",
+            "fontFamily": "GreatVibes",
+            "fontSize": 73.88553813705788,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0,
+        "lineHeight": 0.96
+      },
+      {
+        "id": "ceremony-click-label",
+        "left": 449.0603197173882,
+        "top": 952.3588437298032,
+        "width": 264.3899724517301,
+        "height": 41.95790791169345,
+        "rotation": -27.256822260705647,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "CLICK HERE",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 34.37016309423146,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#000000",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0,
+        "lineHeight": 1.18
+      },
+      {
+        "id": "ceremony-bunny",
+        "left": 561.5009177875584,
+        "top": 968.2728825768957,
+        "width": 144.35438920505254,
+        "height": 130.8525350657269,
+        "rotation": -29.434913196250406,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "bunnyHeartSticker",
+        "crop": {
+          "top": -13.501854139325587,
+          "left": -8.526512829121202e-14,
+          "width": 144.35438920505254,
+          "height": 144.35438920505254,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "photo-two-frame",
+        "left": 627.5756400174228,
+        "top": 575.0479096380117,
+        "width": 306.9353239517768,
+        "height": 398.6173038334764,
+        "rotation": -12.196307358293337,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "paperPhotoFrame",
+        "crop": {
+          "top": 5.684341886080802e-14,
+          "left": -5.684341886080802e-14,
+          "width": 306.9353239517768,
+          "height": 398.6173038334764,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "photo-two-image",
+        "left": 660.0379588815554,
+        "top": 612.3667747828205,
+        "width": 215.68647058436892,
+        "height": 266.09404994003535,
+        "rotation": -17.947240569959853,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "weddingPhoto3",
+        "crop": {
+          "top": -25.193663903054187,
+          "left": -2.842170943040401e-14,
+          "width": 215.686470584369,
+          "height": 386.4483235554204,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false,
+        "photo": "weddingPhoto3",
+        "objectFit": "cover"
+      },
+      {
+        "id": "photo-three-frame",
+        "left": 487.42029781645425,
+        "top": 1114.9911598833612,
+        "width": 286.2178313333835,
+        "height": 371.71146926413445,
+        "rotation": -8.086483844493584,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "paperPhotoFrame",
+        "crop": {
+          "top": 5.684341886080802e-14,
+          "left": -5.684341886080802e-14,
+          "width": 286.2178313333835,
+          "height": 371.71146926413445,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "photo-three-image",
+        "left": 518.3543206126598,
+        "top": 1149.661575072275,
+        "width": 204.70741915700197,
+        "height": 251.1262208818914,
+        "rotation": -13.101750425664232,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "weddingPhoto2",
+        "crop": {
+          "top": -109.86187749256675,
+          "left": -166.4374690548182,
+          "width": 647.2458980314041,
+          "height": 361.2441168387774,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false,
+        "photo": "weddingPhoto2",
+        "objectFit": "cover"
+      },
+      {
+        "id": "rsvp-oval-frame",
+        "left": 685.8196465236402,
+        "top": 837.4040976455027,
+        "width": 471.59145618487656,
+        "height": 565.1277520136707,
+        "rotation": -24.840071862886795,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "ornateRsvpOvalFrame",
+        "crop": {
+          "top": 0,
+          "left": -8.622024653474426,
+          "width": 488.8355054918256,
+          "height": 565.1277520136712,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "rsvp-envelope",
+        "left": 766.9083572397586,
+        "top": 1003.7144495721841,
+        "width": 311.66262495766824,
+        "height": 213.6904893393504,
+        "rotation": 12.882659781192652,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "oliveEnvelopeClosed",
+        "crop": {
+          "top": -232.1363901115156,
+          "left": -125.95192310005993,
+          "width": 516.6448518904639,
+          "height": 516.6448518904639,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "rsvp-wax-seal",
+        "left": 880.4079455330746,
+        "top": 1098.1454377178934,
+        "width": 84.6634483710367,
+        "height": 66.14968611522309,
+        "rotation": 11.430243947910194,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "huyAnhWaxSeal",
+        "crop": {
+          "top": -8.197562895459507,
+          "left": -2.8178510521301137e-14,
+          "width": 84.66344837103672,
+          "height": 84.66344837103672,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "rsvp-title",
+        "left": 890.0831714130021,
+        "top": 1059.3636436493114,
+        "width": 86.86514611253945,
+        "height": 43.41484832735888,
+        "rotation": 13.679730300900758,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "Rsvp",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 36.39571158819943,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#f2f1eb",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0,
+        "lineHeight": 1.18
+      },
+      {
+        "id": "rsvp-kindly-label",
+        "left": 892.2060897585136,
+        "top": 1017.6442819571334,
+        "width": 110.77524837554762,
+        "height": 33.00797962527303,
+        "rotation": 12.49415046147024,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "Kindly",
+            "fontFamily": "GreatVibes",
+            "fontSize": 28.29152569628754,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#beaf9a",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0,
+        "lineHeight": 1.18
+      },
+      {
+        "id": "rsvp-click-label",
+        "left": 822.6577792281608,
+        "top": 1176.3351766560165,
+        "width": 164.42965022321883,
+        "height": 31.7123,
+        "rotation": 13.76978399792621,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "CLICK HERE",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 26.4385,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#f2f1eb",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0,
+        "lineHeight": 1.18
+      },
+      {
+        "id": "rsvp-blossom-spray",
+        "left": 1015.4674451070587,
+        "top": 963.9335378249218,
+        "width": 186.52300976954632,
+        "height": 310.3694482369338,
+        "rotation": 9.390269206818106,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "blossomSpray",
+        "crop": {
+          "top": 4.263256414560601e-13,
+          "left": -43.61815752798206,
+          "width": 310.3694482369338,
+          "height": 310.3694482369338,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "rsvp-branch-left",
+        "left": 737.6905982563694,
+        "top": 1067.151913659012,
+        "width": 109.05817989285599,
+        "height": 193.88120869841066,
+        "rotation": 147.1076148129687,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "botanicalBranch",
+        "crop": {
+          "top": -1.4210854715202004e-14,
+          "left": -7.105427357601002e-15,
+          "width": 109.058179892856,
+          "height": 193.8812086984107,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "rsvp-branch-right",
+        "left": 766.7928059960007,
+        "top": 956.1389358029953,
+        "width": 109.05817989285599,
+        "height": 193.88120869841066,
+        "rotation": -16.087845543597183,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "botanicalBranch",
+        "crop": {
+          "top": -1.4210854715202004e-14,
+          "left": -7.105427357601002e-15,
+          "width": 109.058179892856,
+          "height": 193.8812086984107,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "rsvp-butterfly",
+        "left": 1043.2119537818412,
+        "top": 954.2877256298946,
+        "width": 62.75214304514395,
+        "height": 72.96760819202788,
+        "rotation": -37.112625094137094,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "pinkButterfly",
+        "crop": {
+          "top": 7.105427357601002e-15,
+          "left": 1.4210854715202004e-14,
+          "width": 62.75214304514395,
+          "height": 72.96760819202788,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "invitation-intro",
+        "left": 467.81975176054164,
+        "top": 229.35097566236243,
+        "width": 212.95758065929044,
+        "height": 37.93144677872809,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "MỜI BẠN CHỨNG KIẾN NGÀY CHUNG ĐÔI CỦA",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 13.647745516039654,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.089,
+        "lineHeight": 1.7,
+        "contentKey": "invitationIntro"
+      },
+      {
+        "id": "invitation-names",
+        "left": 470.7810102532937,
+        "top": 279.19472376530746,
+        "width": 207.03506367378637,
+        "height": 131.277554,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "Quốc Huy & \nĐinh Ánh",
+            "fontFamily": "GreatVibes",
+            "fontSize": 36.1223,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.089,
+        "lineHeight": 1.22,
+        "contentKey": "invitationNames"
+      },
+      {
+        "id": "photo-one-frame",
+        "left": 812.4848807624362,
+        "top": 321.8320312431898,
+        "width": 273.83218687567967,
+        "height": 355.6262167216619,
+        "rotation": 26.80622440322791,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "paperPhotoFrame",
+        "crop": {
+          "top": 5.684341886080802e-14,
+          "left": -5.684341886080802e-14,
+          "width": 273.83218687567967,
+          "height": 355.6262167216619,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "photo-one-image",
+        "left": 858.1748363431872,
+        "top": 353.02792897189397,
+        "width": 195.5291238444573,
+        "height": 238.04415468953584,
+        "rotation": 21.52593882268281,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "weddingPhoto1",
+        "crop": {
+          "top": -98.47090532945862,
+          "left": 1.2789769243681803e-13,
+          "width": 195.52912384445742,
+          "height": 350.3321367873817,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false,
+        "photo": "weddingPhoto1",
+        "objectFit": "cover"
+      },
+      {
+        "id": "invitation-pinkLily-42",
+        "left": 822.7688924516095,
+        "top": 570.4668535101137,
+        "width": 372.34573938523926,
+        "height": 413.1925337044059,
+        "rotation": -2.237863496602632,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "pinkLily",
+        "crop": {
+          "top": -315.1931808994394,
+          "left": -180.8501359094665,
+          "width": 724.0429517364188,
+          "height": 1024.2871112097878,
+          "rotation": 0
+        },
+        "flipX": true,
+        "flipY": false
+      },
+      {
+        "id": "invitation-date",
+        "left": 470,
+        "top": 421.66818214809393,
+        "width": 225,
+        "height": 18.650355001906433,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "CHỦ NHẬT · 20-12-2026",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 14,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.089,
+        "lineHeight": 1.18,
+        "contentKey": "invitationDate"
+      },
+      {
+        "id": "music-control",
+        "kind": "action",
+        "action": "music",
+        "label": "Phát hoặc tạm dừng nhạc",
+        "left": 112,
+        "top": 480,
+        "width": 350,
+        "height": 350,
+        "rotation": 0,
+        "opacity": 1
+      },
+      {
+        "id": "ceremony-link",
+        "kind": "action",
+        "action": "details",
+        "label": "Thông tin buổi lễ",
+        "left": 340,
+        "top": 725,
+        "width": 410,
+        "height": 330,
+        "rotation": -27,
+        "opacity": 1
+      },
+      {
+        "id": "rsvp-link",
+        "kind": "action",
+        "action": "rsvp",
+        "label": "Xác nhận tham dự RSVP",
+        "left": 760,
+        "top": 980,
+        "width": 330,
+        "height": 260,
+        "rotation": 14,
+        "opacity": 1
+      },
+      {
+        "id": "photo-two-link",
+        "left": 660.0379588815554,
+        "top": 612.3667747828205,
+        "width": 215.68647058436892,
+        "height": 266.09404994003535,
+        "rotation": -17.947240569959853,
+        "opacity": 1,
+        "kind": "action",
+        "asset": "weddingPhoto3",
+        "crop": {
+          "top": -25.193663903054187,
+          "left": -2.842170943040401e-14,
+          "width": 215.686470584369,
+          "height": 386.4483235554204,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false,
+        "photo": "weddingPhoto3",
+        "objectFit": "cover",
+        "action": "photo",
+        "label": "Xem ảnh cưới"
+      },
+      {
+        "id": "photo-three-link",
+        "left": 518.3543206126598,
+        "top": 1149.661575072275,
+        "width": 204.70741915700197,
+        "height": 251.1262208818914,
+        "rotation": -13.101750425664232,
+        "opacity": 1,
+        "kind": "action",
+        "asset": "weddingPhoto2",
+        "crop": {
+          "top": -109.86187749256675,
+          "left": -166.4374690548182,
+          "width": 647.2458980314041,
+          "height": 361.2441168387774,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false,
+        "photo": "weddingPhoto2",
+        "objectFit": "cover",
+        "action": "photo",
+        "label": "Xem ảnh cưới"
+      },
+      {
+        "id": "photo-one-link",
+        "left": 858.1748363431872,
+        "top": 353.02792897189397,
+        "width": 195.5291238444573,
+        "height": 238.04415468953584,
+        "rotation": 21.52593882268281,
+        "opacity": 1,
+        "kind": "action",
+        "asset": "weddingPhoto1",
+        "crop": {
+          "top": -98.47090532945862,
+          "left": 1.2789769243681803e-13,
+          "width": 195.52912384445742,
+          "height": 350.3321367873817,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false,
+        "photo": "weddingPhoto1",
+        "objectFit": "cover",
+        "action": "photo",
+        "label": "Xem ảnh cưới"
+      }
+    ]
+  },
+  "story": {
+    "width": 1366,
+    "height": 1060,
+    "backgroundColor": "#aa616c",
+    "background": {
+      "asset": "storyBlushPaper",
+      "crop": {
+        "top": -1193.4311932795788,
+        "left": -359.7150231098815,
+        "width": 2085.430046219763,
+        "height": 3707.4311932795786,
+        "rotation": 0
+      },
+      "flipX": false,
+      "flipY": false
+    },
+    "nodes": [
+      {
+        "id": "story-body",
+        "left": 613.6111064881388,
+        "top": 343.4403362091575,
+        "width": 668.9888935118613,
+        "height": 392.48,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "Tụi mình quen nhau khi cùng làm một dự án ở công ty. Em nhớ anh là chàng thiết kế hài hước, chạy mô tô trông hơi “làm màu”. Anh thì nhớ em là cô nàng marketing lúc nào cũng dư năng lượng, ồn ào.\nThấy anh “làm màu” vậy mà em lại là người “cầm cưa” trước. Mãi đến một chuyến công tác xa, anh mới chịu ngỏ lời.\nCó lần anh bảo “Dù bé có biến thành bất cứ con gì, anh vẫn sẽ yêu bé.” Em nhớ mãi câu đó. Ngày thường, anh cứ động viên em làm điều mình thích. Còn em thì thích nấu những món anh thích, đợi anh về ăn cùng.\nĐúng sinh nhật em, anh cầu hôn. Vậy là lần này anh chủ động, còn em chỉ việc gật đầu. Sắp tới, tụi mình sẽ về chung một nhà.\nHẹn gặp bạn trong ngày cưới của tụi mình nhé♡\n",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 16,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "left",
+        "letterSpacing": 0.116,
+        "lineHeight": 2.17,
+        "contentKey": "storyBody"
+      },
+      {
+        "id": "story-subtitle",
+        "left": 613.6111064881388,
+        "top": 286.056271450299,
+        "width": 566.5436202642031,
+        "height": 18.639954,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "TỪ ĐỒNG NGHIỆP BẤT ỔN, ĐẾN MỘT ĐỜI THƯƠNG NHAU ",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 16.0001,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "left",
+        "letterSpacing": 0.116,
+        "lineHeight": 1.18,
+        "contentKey": "storySubtitle"
+      },
+      {
+        "id": "story-title",
+        "left": 683,
+        "top": 138.06182269205698,
+        "width": 442.9590952806084,
+        "height": 109.2503379993835,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "Love Story",
+            "fontFamily": "GreatVibes",
+            "fontSize": 91.53982887993227,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#4e542a",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": -0.003,
+        "lineHeight": 1.18
+      },
+      {
+        "id": "story-our-label",
+        "left": 818.9653498125878,
+        "top": 96.69162576084125,
+        "width": 135.77089133617602,
+        "height": 56.68692667699502,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "O",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 48.06308018017112,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#4e542a",
+            "textDecoration": "none"
+          },
+          {
+            "text": "UR",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 48.06308018017112,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#4e542a",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.004,
+        "lineHeight": 1.18
+      },
+      {
+        "id": "story-collage",
+        "kind": "standaloneImage",
+        "asset": "collageReference",
+        "left": 100,
+        "top": 20,
+        "width": 476,
+        "height": 1020,
+        "rotation": 0,
+        "opacity": 1,
+        "alt": "Những khoảnh khắc trong câu chuyện tình yêu"
+      }
+    ]
+  },
+  "dresscode": {
+    "width": 1366,
+    "height": 640,
+    "backgroundColor": "#686d40",
+    "background": {
+      "asset": "dresscodeBotanicalPaper",
+      "crop": {
+        "top": -299.679525222552,
+        "left": 299,
+        "width": 768,
+        "height": 1367.359050445104,
+        "rotation": -90
+      },
+      "flipX": false,
+      "flipY": false
+    },
+    "nodes": [
+      {
+        "id": "dresscode-happilyEverAfterBunnies-1",
+        "left": 548.1732490071016,
+        "top": 22.000000000000057,
+        "width": 269.65350198579677,
+        "height": 241.33668200000005,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "image",
+        "asset": "happilyEverAfterBunnies",
+        "crop": {
+          "top": -28.316819985796727,
+          "left": 8.526512829121202e-14,
+          "width": 269.65350198579677,
+          "height": 269.65350198579677,
+          "rotation": 0
+        },
+        "flipX": false,
+        "flipY": false
+      },
+      {
+        "id": "dresscode-body",
+        "left": 283.2625000000005,
+        "top": 481.25000000000017,
+        "width": 837.9375,
+        "height": 81.413318,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "Chúng mình không có quy định về dress code, nên bạn hãy thoải mái lựa chọn bộ trang phục mình yêu thích và cảm thấy tự tin nhất nhé. Hy vọng chúng ta sẽ có một buổi tiệc thật vui và nhiều kỷ niệm đẹp bên nhau!",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 18.6667,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.116,
+        "lineHeight": 1.66,
+        "contentKey": "dresscodeBody"
+      },
+      {
+        "id": "ceremony-description",
+        "left": 244.80000000000024,
+        "top": 346.58668200000005,
+        "width": 876.4,
+        "height": 51.413318000000004,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "Hôn lễ sẽ được tổ chức tại Nhà hàng Thúy Nga Plaza. Hẹn gặp bạn lúc 17h, Chủ nhật, ngày 20-12-2026 tại 463 Đội Cấn, Ngọc Hà, Hà Nội.",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 18.6667,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.116,
+        "lineHeight": 1.66,
+        "contentKey": "ceremonyDescription"
+      },
+      {
+        "id": "dresscode-title",
+        "left": 623.8593750000005,
+        "top": 437.83668200000005,
+        "width": 118.28125,
+        "height": 20.026636,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "DRESSCODE",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 17.3334,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.116,
+        "lineHeight": 1.18
+      },
+      {
+        "id": "ceremony-description-title",
+        "left": 483,
+        "top": 304.56004600000006,
+        "width": 400,
+        "height": 20.026636,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "HÔN LỄ CỦA CHÚNG MÌNH",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 17.3334,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.037,
+        "lineHeight": 1.18,
+        "contentKey": "ceremonyDescriptionTitle"
+      }
+    ]
+  },
+  "countdown": {
+    "width": 1366,
+    "height": 523,
+    "backgroundColor": "#ffffff",
+    "background": {
+      "asset": "countdownPinkBunnies",
+      "crop": {
+        "top": -214.34055536579785,
+        "left": 0,
+        "width": 1368.0322336296106,
+        "height": 763.2479836791869,
+        "rotation": 0
+      },
+      "flipX": false,
+      "flipY": false
+    },
+    "nodes": [
+      {
+        "id": "countdown-clock",
+        "left": 492.7451205227685,
+        "top": 104.36000849999999,
+        "width": 380.509758954463,
+        "height": 190.2548794772315,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "clock"
+      },
+      {
+        "id": "countdown-note",
+        "left": 406.6903540174127,
+        "top": 26.06000850000001,
+        "width": 552.6192919651746,
+        "height": 52.479983000000004,
+        "rotation": 0,
+        "opacity": 1,
+        "kind": "text",
+        "regions": [
+          {
+            "text": "THIỆP CƯỚI SẼ SỚM ĐƯỢC GỬI ĐẾN BẠN\nHẸN BẠN TRONG NGÀY VUI CỦA CHÚNG MÌNH NHÉ",
+            "fontFamily": "CormorantGaramond",
+            "fontSize": 18.6667,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#496032",
+            "textDecoration": "none"
+          }
+        ],
+        "align": "center",
+        "letterSpacing": 0.089,
+        "lineHeight": 1.71,
+        "contentKey": "countdownNote"
+      }
+    ]
+  }
+}

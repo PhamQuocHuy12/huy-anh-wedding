@@ -1,0 +1,151 @@
+.cover-date{
+  text-align:center;
+  font:22px/1.3 CormorantGaramond,Georgia,serif;
+  letter-spacing:.04em;
+  color:var(--olive)}
+
+.text-node[data-source-id="cover-names"] .text-content>span,.text-node[data-source-id="invitation-names"] .text-content>span{
+  font-family:GreatVibes,Georgia,serif!important}
+
+.mobile-cover h1,.view.rsvp .rsvp-mobile-heading{
+  font-family:GreatVibes,Georgia,serif}
+
+.mobile-cover-date{
+  font:16px/1.6 CormorantGaramond,Georgia,serif;
+  text-align:center;
+  margin:0 0 24px}
+
+.event-details{
+  width:100%;
+  padding:72px clamp(20px,5vw,80px) 110px;
+  background:#ded9c2 url('/assets/backgrounds/invitation-vintage-floral.webp') center/cover;
+  color:var(--rose);
+  text-align:center}
+
+.event-paper{
+  max-width:1000px;
+  margin:auto;
+  padding:64px clamp(24px,6vw,90px);
+  background:#fff7e8ed;
+  border:1px solid #baa780;
+  outline:4px double #baa780;
+  outline-offset:-12px;
+  box-shadow:0 8px 35px #4e542a18}
+
+.event-eyebrow{
+  font:16px/1.6 CormorantGaramond,Georgia,serif;
+  letter-spacing:.16em}
+
+.event-details h2{
+  font:clamp(40px,5vw,68px)/1.35 GreatVibes,Georgia,serif;
+  margin:16px 0 26px}
+
+.event-couple{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:24px;
+  flex-wrap:wrap;
+  font:clamp(23px,3vw,34px)/1.5 CormorantGaramond,Georgia,serif;
+  color:var(--olive)}
+
+.event-couple i{
+  font:40px/1.2 GreatVibes,GreatVibes,cursive;
+  color:var(--rose)}
+
+.event-time{
+  margin-top:36px;
+  font:clamp(42px,5vw,64px)/1.4 CormorantGaramond,Georgia,serif;
+  color:var(--olive)}
+
+.event-date{
+  font:clamp(22px,3vw,32px)/1.5 CormorantGaramond,Georgia,serif}
+
+.event-lunar{
+  font:18px/1.8 CormorantGaramond,Georgia,serif;
+  margin-top:8px}
+
+.event-divider{
+  width:80px;
+  height:1px;
+  background:#b39070;
+  margin:32px auto}
+
+.event-details h3{
+  font:clamp(24px,3vw,36px)/1.5 CormorantGaramond,Georgia,serif;
+  color:var(--olive)}
+
+.event-address{
+  font:20px/1.8 CormorantGaramond,Georgia,serif;
+  margin-top:8px}
+
+.event-map{
+  display:inline-block;
+  min-height:48px;
+  margin-top:28px;
+  padding:10px 28px;
+  background:var(--olive);
+  color:var(--ivory);
+  border-radius:4px;
+  text-decoration:none;
+  font:18px/1.55 CormorantGaramond,Georgia,serif}
+
+@media(max-width:900px){
+  
+ .view.details>.event-details{
+  display:none}
+
+ .mobile-cover h1{
+  margin-bottom:12px}
+
+ .event-details{
+  padding:42px 18px calc(110px + env(safe-area-inset-bottom))}
+
+ .event-paper{
+  padding:45px 20px}
+
+ .event-eyebrow{
+  font-size:14px;
+  letter-spacing:.1em}
+
+ .event-details h2{
+  font-size:42px}
+
+ .event-couple{
+  flex-direction:column;
+  gap:4px;
+  font-size:25px}
+
+ .event-couple i{
+  font-size:32px}
+
+ .event-date{
+  font-size:23px}
+
+ .event-address{
+  font-size:18px;
+  overflow-wrap:anywhere}
+
+ .event-lunar{
+  font-size:16px}
+
+}
+
+
+/* Vietnamese-complete fonts shared with the newer wedding invitation. */
+.text-node[data-source-id="cover-names"] .text-content,
+.text-node[data-source-id="invitation-names"] .text-content{
+  letter-spacing:0!important}
+
+.mobile-cover h1,.event-details h2,.rsvp-mobile-heading{
+  letter-spacing:0;
+  font-weight:400}
+
+.navigation button,.music,.event-eyebrow,.event-map,.mobile-open,.toast,.preview-notice,
+.rsvp-form label,.rsvp-form legend,.rsvp-form input,.rsvp-form textarea,.rsvp-form button,
+.rsvp-form label.choice,.rsvp-form .live-rsvp{
+  font-family:'Segoe UI',Arial,sans-serif}
+
+.event-eyebrow{
+  font-weight:400}
+

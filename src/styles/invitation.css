@@ -1,0 +1,38 @@
+/* One Canva composition: all original positions, crops, rotations and layers scale together. */
+.view.invitation{
+  
+  display:flex;
+  
+  flex-direction:column;
+  
+  align-items:center;
+  
+  justify-content:center;
+  
+  min-height:100svh;
+  
+  padding:0 0 calc(96px + env(safe-area-inset-bottom));
+  
+  background:#ddd9c7;
+  
+}
+
+.view.invitation>.page-shell{
+  
+  display:block;
+  
+  flex:0 0 auto;
+  
+  margin:auto;
+  
+  overflow:visible;
+  
+}
+
+@media(min-width:901px){
+  
+  .view.invitation>.page-shell{
+  box-shadow:0 8px 36px #302c1914}
+
+}
+

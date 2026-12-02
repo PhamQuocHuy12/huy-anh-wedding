@@ -1,0 +1,356 @@
+/* Responsive cover, details and RSVP form. Invitation composition is shared across screens. */
+@media(max-width:900px){
+  
+
+  .mobile-cover{
+  padding:calc(38px + env(safe-area-inset-top)) 22px 28px;
+  min-height:100svh;
+  justify-content:center;
+  gap:0}
+
+  .mobile-cover .intro{
+  font-size:13px;
+  margin-bottom:20px}
+
+  .mobile-cover h1{
+  font-size:clamp(38px,10vw,58px);
+  line-height:1.2;
+  max-width:450px;
+  margin-bottom:22px}
+
+  .mobile-envelope{
+  width:min(100%,390px);
+  height:auto;
+  aspect-ratio:993/754;
+  flex-shrink:0}
+
+  .mobile-envelope .envelope-img{
+  position:static;
+  width:100%;
+  height:auto;
+  pointer-events:none}
+
+  .mobile-envelope .seal-img{
+  position:absolute;
+  left:49%;
+  top:57%;
+  width:24%;
+  transform:translate(-50%,-50%);
+  pointer-events:none}
+
+  .mobile-open{
+  min-height:48px;
+  padding:12px 8px;
+  margin-top:5px;
+  font-size:13px;
+  letter-spacing:.1em}
+
+  .mobile-lilies{
+  height:68px;
+  width:125px;
+  margin-top:10px}
+
+  .mobile-lilies-second{
+  height:48px;
+  margin:-55px 0 7px 24px;
+  transform:rotate(71deg)}
+
+
+  .mobile-details{
+  max-width:900px;
+  margin:auto}
+
+  .mobile-story,.mobile-dress,.mobile-schedule{
+  padding-left:max(24px,calc((100% - 540px)/2));
+  padding-right:max(24px,calc((100% - 540px)/2))}
+
+  .mobile-story{
+  padding-top:48px;
+  padding-bottom:40px}
+
+  .mobile-story h1{
+  font-size:58px}
+
+  .mobile-story h2{
+  font-size:14px;
+  line-height:1.8;
+  margin:23px 0}
+
+  .mobile-story .collage-small{
+  display:block;
+  width:min(100%,330px);
+  height:auto;
+  max-height:none;
+  aspect-ratio:476/1020;
+  object-fit:contain;
+  border:0;
+  box-shadow:none;
+  margin:26px auto 30px;
+  transform:none}
+
+  .mobile-story .story-copy{
+  font-size:17px;
+  line-height:1.85}
+
+  .mobile-dress{
+  padding-top:38px;
+  padding-bottom:42px}
+
+  .mobile-dress h2{
+  font-size:15px;
+  line-height:1.6}
+
+  .mobile-dress p{
+  font-size:17px;
+  line-height:1.85}
+
+  .mobile-countdown{
+  padding:35px 24px 130px}
+
+  .mobile-countdown>p{
+  font-size:13px;
+  line-height:1.8;
+  letter-spacing:.035em;
+  max-width:480px;
+  margin:auto}
+
+  .mobile-countdown .clock{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:8px;
+  max-width:450px;
+  margin:25px auto 0;
+  letter-spacing:0}
+
+  .clock>span{
+  min-width:0;
+  padding:12px 3px;
+  background:#fff7ed94;
+  border:1px solid #a44f5c35;
+  border-radius:3px}
+
+  .clock b{
+  display:block;
+  font:700 clamp(25px,7vw,38px)/1.3 CormorantGaramond,Georgia,serif}
+
+  .clock small{
+  display:block;
+  margin-top:5px;
+  font:14px/1.4 CormorantGaramond,Georgia,serif}
+
+  .mobile-schedule{
+  padding-top:45px;
+  padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+
+  .mobile-schedule h2{
+  font-size:21px;
+  line-height:1.6;
+  margin-bottom:38px}
+
+  .schedule-list{
+  grid-template-columns:minmax(0,1fr);
+  gap:30px;
+  max-width:460px;
+  margin:auto}
+
+  .schedule-item,.schedule-item:last-child{
+  display:grid;
+  grid-template-columns:72px minmax(0,1fr);
+  grid-template-rows:auto auto;
+  column-gap:18px;
+  align-items:center;
+  grid-column:auto;
+  width:100%;
+  min-height:155px;
+  margin:0;
+  padding:30px 25px 25px;
+  text-align:left}
+
+  .schedule-item>img:not(.seal){
+  grid-column:1;
+  grid-row:1/3;
+  width:65px;
+  height:65px;
+  margin:0;
+  object-fit:contain}
+
+  .schedule-item>b{
+  grid-column:2;
+  align-self:end;
+  font-size:29px;
+  line-height:1.3}
+
+  .schedule-item>p{
+  grid-column:2;
+  align-self:start;
+  font-size:17px;
+  line-height:1.5;
+  margin-top:3px}
+
+  .schedule-item .seal{
+  width:43px;
+  height:43px;
+  left:calc(50% - 21px);
+  top:-19px}
+
+  .mobile-venue{
+  margin-top:40px;
+  font-size:17px;
+  overflow-wrap:anywhere}
+
+  .mobile-venue h3{
+  font-size:26px}
+
+  .mobile-map{
+  font-size:16px;
+  max-width:100%;
+  padding:25px 18px}
+
+
+  .view.rsvp>.page-shell{
+  width:100%!important;
+  padding:48px 20px calc(110px + env(safe-area-inset-bottom))}
+
+  .view.rsvp .rsvp-mobile-heading{
+  font-size:clamp(30px,7.5vw,40px);
+  line-height:1.4;
+  max-width:440px;
+  margin-bottom:35px}
+
+  .view.rsvp .form-frame-mobile{
+  padding:58px clamp(22px,7vw,45px) 66px;
+  min-width:0;
+  background:transparent url('/assets/decorations/ivory-rsvp-form-frame.webp') center/100% 100% no-repeat;
+  border:0;
+  outline:0;
+  border-radius:0;
+  box-shadow:none}
+
+  .view.rsvp .form-frame-mobile:before{
+  top:-28px;
+  left:-5px;
+  background-image:url('/assets/decorations/pink-flower-large.webp');
+  width:100px;
+  height:100px;
+  transform:rotate(92deg)}
+
+  .view.rsvp .form-frame-mobile:after{
+  content:'';
+  position:absolute;
+  right:-6px;
+  top:-24px;
+  width:64px;
+  height:100px;
+  background:url('/assets/decorations/pink-lily.webp') center/contain no-repeat;
+  transform:rotate(-12deg);
+  pointer-events:none}
+
+  .view.rsvp .rsvp-form:after{
+  content:'';
+  display:block;
+  width:95px;
+  height:85px;
+  background:url('/assets/decorations/wedding-bunnies-line-art.webp') center/contain no-repeat;
+  margin:28px auto -25px;
+  pointer-events:none}
+
+  .view.rsvp .rsvp-form{
+  min-width:0;
+  overflow-wrap:break-word}
+
+  .view.rsvp .rsvp-form h1{
+  font-size:21px;
+  line-height:1.5;
+  margin-bottom:28px}
+
+  .view.rsvp .rsvp-form input,.view.rsvp .rsvp-form textarea{
+  font-size:16px;
+  min-width:0}
+
+  .view.rsvp .rsvp-form input:not([type=radio]){
+  min-height:48px}
+
+  .view.rsvp .rsvp-form label,.view.rsvp .rsvp-form legend{
+  font-size:16px;
+  line-height:1.6}
+
+  .view.rsvp .rsvp-form label.choice{
+  min-height:48px;
+  padding:11px 10px}
+
+  .view.rsvp .rsvp-form .submit,.view.rsvp .live-rsvp{
+  min-height:48px;
+  font-size:18px}
+
+  .view.rsvp .preview-notice{
+  font-size:12px;
+  line-height:1.7;
+  margin-top:12px}
+
+
+  .navigation{
+  left:max(10px,env(safe-area-inset-left));
+  right:68px;
+  bottom:calc(10px + env(safe-area-inset-bottom));
+  max-width:440px;
+  width:auto;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr)) 44px;
+  gap:0;
+  padding:3px;
+  border-radius:5px;
+  opacity:1}
+
+  .navigation button{
+  padding:8px 3px;
+  font-size:14px;
+  min-height:44px;
+  min-width:0;
+  white-space:nowrap}
+
+  .navigation button:last-child{
+  padding:0;
+  font:24px/1 Arial,sans-serif;
+  min-width:44px}
+
+  .music{
+  right:max(11px,env(safe-area-inset-right));
+  bottom:calc(14px + env(safe-area-inset-bottom));
+  width:44px;
+  height:44px}
+
+  .toast{
+  bottom:calc(84px + env(safe-area-inset-bottom));
+  font-size:16px}
+
+  dialog{
+  max-width:100vw;
+  max-height:100svh}
+
+  dialog img{
+  max-width:94vw;
+  max-height:86svh}
+
+  dialog button{
+  top:calc(12px + env(safe-area-inset-top));
+  width:48px;
+  height:48px}
+
+}
+
+
+@media(max-width:360px){
+  .navigation button{
+  font-size:13px}
+.schedule-item,.schedule-item:last-child{
+  padding-left:20px;
+  padding-right:20px;
+  column-gap:12px;
+  grid-template-columns:58px minmax(0,1fr)}
+.schedule-item>img:not(.seal){
+  width:55px;
+  height:55px}
+.schedule-item>p{
+  font-size:16px}
+}
+

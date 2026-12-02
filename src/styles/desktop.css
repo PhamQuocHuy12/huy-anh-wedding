@@ -1,0 +1,157 @@
+/* Full-width desktop pages and the original RSVP frame around a flowing form. */
+@media(min-width:901px){
+  
+  .view:not(.cover){
+  padding:0 0 104px}
+
+  .page-shell{
+  margin-left:auto;
+  margin-right:auto}
+
+  .view.invitation{
+  background:#ddd9c7}
+
+  .view.details{
+  background:#e8dfd1}
+
+  .view.details>.page-shell{
+  box-shadow:0 8px 36px #302c1914}
+
+  .view.cover .artboard{
+  background:transparent!important}
+
+  .view.cover .artboard>.background-image{
+  display:none}
+
+  .view.rsvp{
+  background:#4e542a url('/assets/backgrounds/rsvp-ivory-paper.webp') center/cover fixed}
+
+  .view.rsvp>.page-shell{
+  width:100%!important;
+  height:auto!important;
+  padding:34px 48px 0}
+
+  .view.rsvp .artboard{
+  position:relative!important;
+  width:100%!important;
+  height:auto!important;
+  transform:none!important;
+  background:transparent!important;
+  overflow:visible}
+
+  .view.rsvp .artboard>.node,.view.rsvp .artboard>.background-image{
+  display:none}
+
+  .view.rsvp .rsvp-mobile-heading{
+  display:block;
+  max-width:800px;
+  margin:0 auto 46px;
+  text-align:center;
+  color:#f2f1eb;
+  font:46px/1.35 GreatVibes,GreatVibes,cursive}
+
+  .view.rsvp .form-frame-mobile{
+  position:relative;
+  width:100%;
+  max-width:680px;
+  margin:auto;
+  padding:84px 80px 88px;
+  background:url('/assets/decorations/ivory-rsvp-form-frame.webp') center/100% 100% no-repeat}
+
+  .view.rsvp .form-frame-mobile:before{
+  content:'';
+  position:absolute;
+  left:-40px;
+  top:-8px;
+  width:115px;
+  height:115px;
+  background:url('/assets/decorations/pink-flower-large.webp') center/contain no-repeat;
+  transform:rotate(92deg);
+  pointer-events:none}
+
+  .view.rsvp .form-frame-mobile:after{
+  content:'';
+  position:absolute;
+  right:-15px;
+  top:-18px;
+  width:85px;
+  height:120px;
+  background:url('/assets/decorations/pink-lily.webp') center/contain no-repeat;
+  transform:rotate(-12deg);
+  pointer-events:none}
+
+  .view.rsvp .rsvp-form{
+  position:relative!important;
+  inset:auto!important;
+  width:100%!important;
+  height:auto!important;
+  font:16px/1.55 CormorantGaramond,Georgia,serif}
+
+  .view.rsvp .rsvp-form h1{
+  font-size:22px;
+  line-height:1.5;
+  margin:0 0 28px}
+
+  .view.rsvp .rsvp-form label,.view.rsvp .rsvp-form legend{
+  font-size:16px;
+  line-height:1.6}
+
+  .view.rsvp .rsvp-form input:not([type=radio]),.view.rsvp .rsvp-form textarea{
+  min-height:48px;
+  padding:11px 12px;
+  font-size:16px;
+  margin-bottom:24px}
+
+  .view.rsvp .rsvp-form label.choice{
+  min-height:48px;
+  padding:11px 12px;
+  font-size:16px}
+
+  .view.rsvp .rsvp-form fieldset{
+  margin-bottom:24px}
+
+  .view.rsvp .rsvp-form textarea{
+  min-height:110px}
+
+  .view.rsvp .rsvp-form .submit{
+  min-height:48px;
+  font-size:18px}
+
+  .view.rsvp .preview-notice{
+  font-size:12px;
+  line-height:1.6;
+  margin-top:12px}
+
+  .view.rsvp .rsvp-form:after{
+  content:'';
+  display:block;
+  width:100px;
+  height:90px;
+  margin:24px auto -24px;
+  background:url('/assets/decorations/wedding-bunnies-line-art.webp') center/contain no-repeat;
+  pointer-events:none}
+
+  .navigation{
+  left:50%;
+  bottom:20px;
+  transform:translateX(-50%);
+  max-width:calc(100vw - 140px);
+  opacity:1;
+  border-radius:4px}
+
+  .navigation button{
+  min-height:44px;
+  min-width:44px;
+  font-size:15px;
+  padding:8px 20px}
+
+  .navigation button:last-child{
+  font:24px/1 Arial,sans-serif;
+  padding:4px 12px}
+
+  .music{
+  right:24px;
+  bottom:24px}
+
+}
+

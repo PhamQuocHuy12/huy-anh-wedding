@@ -1,0 +1,41 @@
+# Replace the website photos
+
+The eight active photos are in `public/assets/photos/`. Replace a file with your own JPG image using the same filename. The website will keep its frame and layout. Refresh the browser after replacing a file.
+
+| Filename | Where it appears |
+| --- | --- |
+| `wedding-01.jpg` | Couple portrait on the main invitation |
+| `wedding-02.jpg` | Portrait on the main invitation and in the Love Story lace frame |
+| `wedding-03.jpg` | Seated portrait on the main invitation |
+| `wedding-04.jpg` | Love Story oval portrait |
+| `casual-01.jpg` | Love Story casual grid: top left |
+| `casual-02.jpg` | Love Story casual grid: top right |
+| `casual-03.jpg` | Love Story casual grid: bottom left |
+| `casual-04.jpg` | Love Story casual grid: bottom right |
+
+## Adjust a casual photo's crop
+
+Edit `src/data/casual-photos.js`. Each row corresponds to one numbered photo and is shared by desktop and mobile:
+
+- `position`: the horizontal and vertical focus, using CSS `object-position`. For example, `50% 22%` keeps the crop centered horizontally and shows more of the upper part of the image.
+- `zoom`: enlarges the photo inside the opening. `1` fills the opening; `1.25` brings the couple closer.
+- `imageRotation`: rotates the photograph inside its frame. The current JPGs use `0`; the browser handles their EXIF orientation automatically.
+- `rotation`: tilts the entire paper frame.
+- `x` and `y`: position the frame in the collage. Leave these unchanged when just replacing photos.
+
+Wedding portrait crops are in `src/data/photo-crops.js`. Their `position` setting is shared by the desktop invitation, mobile invitation, and story portraits. Photos fill their openings without stretching; the original JPGs remain unchanged.
+
+## Frames and other artwork
+
+Shared frame files are in `public/assets/decorations/`:
+
+| Filename | Purpose |
+| --- | --- |
+| `photo-frame-instant.webp` | Four casual photos |
+| `photo-frame-paper.webp` | Main invitation photos |
+| `photo-frame-lace.webp` | Love Story rectangular portrait |
+| `photo-frame-oval.webp` | Love Story oval portrait |
+
+Keep a replacement frame's transparent opening in the same position. To use a different photo format or filename, update `src/data/asset-manifest.json`.
+
+The former low-resolution collage is stored separately in `public/assets/reference/collage-preview.webp`; it is not used to display the gallery.

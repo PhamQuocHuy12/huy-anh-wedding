@@ -1,0 +1,1641 @@
+{
+  "type": "fixed",
+  "id": "PBB8z049LYQXpRXg",
+  "dimensions": {
+    "width": 1366,
+    "height": 3425
+  },
+  "background": {
+    "color": {
+      "type": "solid",
+      "color": "#ffffff"
+    },
+    "media": {
+      "type": "image",
+      "mediaId": "MAHYdy2YSYY",
+      "imageBox": {
+        "top": 0,
+        "left": -2840.333333333332,
+        "width": 7046.666666666664,
+        "height": 4228,
+        "rotation": 0
+      }
+    },
+    "isMediaReplaceable": true,
+    "flipX": false,
+    "flipY": false
+  },
+  "elements": [
+    {
+      "id": "LBXqlNllPgcPypNw",
+      "top": 199.78938428430615,
+      "left": 37.25116325101692,
+      "width": 1319.5598079190424,
+      "height": 1572.1433821710302,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "group",
+      "children": [
+        {
+          "id": "LB7mhwCLM8gd0kDz",
+          "top": 199.78938428430615,
+          "left": 37.25116325101749,
+          "width": 1319.559807919042,
+          "height": 1572.1433821710302,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHYRzexu3A",
+              "imageBox": {
+                "top": -57.516831199268715,
+                "left": -299.4946783974543,
+                "width": 2022.2528908373145,
+                "height": 2022.2528908373145,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBXqlNllPgcPypNw-LB7mhwCLM8gd0kDz"
+        },
+        {
+          "id": "LB1LnpTkFh5NZ0Zf",
+          "top": 287.17834617857727,
+          "left": 37.25116325101703,
+          "width": 1311.072274964411,
+          "height": 1086.1903295166476,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M32 0L64 32L32 64L0 32L32 0Z",
+              "fill": {
+                "media": {
+                  "type": "image",
+                  "mediaId": "MAHYR8gg0wQ",
+                  "imageBox": {
+                    "top": 0,
+                    "left": -237.472690515579,
+                    "width": 1786.017656007968,
+                    "height": 1086.190329572193,
+                    "rotation": 0
+                  }
+                },
+                "isMediaReplaceable": true,
+                "flipX": false,
+                "flipY": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 20
+            }
+          ],
+          "textContents": [],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 67.30542642434705,
+              "height": 55.76084911726508
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBXqlNllPgcPypNw-LB1LnpTkFh5NZ0Zf"
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBXqlNllPgcPypNw"
+    },
+    {
+      "id": "LBRt1LXtJfHzGNSz",
+      "top": 2598.6093649868285,
+      "left": 311.45337930725066,
+      "width": 365.1525541338931,
+      "height": 670.7021857071546,
+      "rotation": -70.62215657900819,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYSHBKbHA",
+          "imageBox": {
+            "top": 0,
+            "left": -146.77420514310958,
+            "width": 670.7021857071546,
+            "height": 670.7021857071546,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBRt1LXtJfHzGNSz"
+    },
+    {
+      "id": "LB37Qc81DC7HxfZd",
+      "top": 267.50569927665026,
+      "left": 285.777277156722,
+      "width": 786.8477397828585,
+      "height": 1145.630684793547,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "shape",
+      "viewBox": {
+        "top": 0,
+        "left": 0,
+        "width": 402.26,
+        "height": 499.92
+      },
+      "paths": [
+        {
+          "d": "M402.26,201.13v97.65c0,111.08-90.05,201.13-201.13,201.13h0C90.05,499.92,0,409.87,0,298.78v-97.65  C0,90.05,90.05,0,201.13,0h0C312.21,0,402.26,90.05,402.26,201.13z",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHYOeEHD-c",
+              "imageBox": {
+                "top": 0,
+                "left": -58.434286073396436,
+                "width": 903.7163119296514,
+                "height": 1145.6077704216916,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "cornerRounding": 0
+        }
+      ],
+      "textContents": [],
+      "nineSlice": {
+        "sliceBox": {
+          "top": 0,
+          "left": 0,
+          "width": 402.26,
+          "height": 499.92
+        },
+        "resizeCenter": {
+          "width": 283.9907687479829,
+          "height": 413.48347644181075
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LB37Qc81DC7HxfZd"
+    },
+    {
+      "id": "LBqDjfyKR55vJCcy",
+      "top": 233.24880173286806,
+      "left": 213.34270359937676,
+      "width": 968.1726804902186,
+      "height": 1182.9942318650008,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYOd793mE",
+          "imageBox": {
+            "top": -272.26926691323354,
+            "left": 0,
+            "width": 968.1726804902186,
+            "height": 1721.195876427056,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBqDjfyKR55vJCcy"
+    },
+    {
+      "id": "LB8XZmp962B0vBYl",
+      "top": 290.27390791267015,
+      "left": 864.2454885929305,
+      "width": 416.75905669329916,
+      "height": 413.1689299492899,
+      "rotation": -19.461384644638972,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYOe8_0SA",
+          "imageBox": {
+            "top": -1.7950633720045346,
+            "left": 0,
+            "width": 416.759056693299,
+            "height": 416.759056693299,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LB8XZmp962B0vBYl"
+    },
+    {
+      "id": "LB04Q7jdzYjyJtSf",
+      "top": 125.99480556657204,
+      "left": 512.859552252598,
+      "width": 463.9340429473979,
+      "height": 458.6169394508005,
+      "rotation": -19.461384644638972,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYOesvtzA",
+          "imageBox": {
+            "top": -1.9910207512521652,
+            "left": -2.842170943040401e-14,
+            "width": 463.9340429473979,
+            "height": 462.59898095330476,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LB04Q7jdzYjyJtSf"
+    },
+    {
+      "id": "LBYF2p3m473Ky11m",
+      "top": 142.34224263259262,
+      "left": 519.668542624235,
+      "width": 47.19404664467318,
+      "height": 43.83907929765737,
+      "rotation": -19.461384644638972,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYOThIDUs",
+          "imageBox": {
+            "top": -11.662142131965638,
+            "left": -10.600626370748763,
+            "width": 68.70441888080913,
+            "height": 68.70441888080913,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBYF2p3m473Ky11m"
+    },
+    {
+      "id": "LBznlL5Jn99JRQYZ",
+      "top": 558.1692091297323,
+      "left": 990.3663460877489,
+      "width": 102.88120590237973,
+      "height": 94.7594013979208,
+      "rotation": -19.461384644638972,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYOThIDUs",
+          "imageBox": {
+            "top": -25.208047822792437,
+            "left": -22.478577516309322,
+            "width": 148.5065314062235,
+            "height": 148.5065314062235,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBznlL5Jn99JRQYZ"
+    },
+    {
+      "id": "LBTdqDqNXj6Z0qJB",
+      "top": 813.0795607777234,
+      "left": -20.11615061051964,
+      "width": 1383.3845900366268,
+      "height": 942.0242733382769,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "group",
+      "children": [
+        {
+          "id": "LBZqQKv2M5YtVTcC",
+          "top": 813.0795607777236,
+          "left": -20.116150610519526,
+          "width": 1383.3845900366266,
+          "height": 942.024273338277,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHYR1fJ8oo",
+              "imageBox": {
+                "top": -553.3903192192035,
+                "left": -135.52510459651862,
+                "width": 1673.5172240303273,
+                "height": 1673.5172240303273,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBTdqDqNXj6Z0qJB-LBZqQKv2M5YtVTcC"
+        },
+        {
+          "id": "LBTJRz2NwTf7w4jT",
+          "top": 1143.3509827442817,
+          "left": 584.2436220821057,
+          "width": 217.2554218155028,
+          "height": 168.66422857771164,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHYI5EXI1g",
+              "imageBox": {
+                "top": -21.57727325910761,
+                "left": -1.7312673721424682e-14,
+                "width": 217.25542181550287,
+                "height": 217.25542181550287,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBTdqDqNXj6Z0qJB-LBTJRz2NwTf7w4jT"
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBTdqDqNXj6Z0qJB"
+    },
+    {
+      "id": "LBGvXFyQ6d2nGmgn",
+      "top": 83.3664971954355,
+      "left": -44.55583467077528,
+      "width": 467.2085164170092,
+      "height": 467.20851641700926,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "group",
+      "children": [
+        {
+          "id": "LBpkDmb2JBhqK4Cm",
+          "top": 145.1959754055282,
+          "left": 17.27364353931742,
+          "width": 343.54955999682375,
+          "height": 343.54955999682375,
+          "rotation": -60.92402447306596,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAELX9OCUJY",
+              "imageBox": {
+                "top": 0,
+                "left": 0,
+                "width": 343.54955999682375,
+                "height": 343.54955999682375,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBGvXFyQ6d2nGmgn-LBpkDmb2JBhqK4Cm"
+        },
+        {
+          "id": "LBw5ZVTccjW9f5cj",
+          "top": 213.26933476797268,
+          "left": -13.347884550208676,
+          "width": 275.6945307909781,
+          "height": 135.61865355598698,
+          "rotation": -60.92402447306596,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "CLICK TO LISTEN",
+              "formatting": {
+                "fontSize": 35.806811463078006,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "justify",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0.155,
+                "fontRef": "YAHNdQLKrkc,0"
+              }
+            }
+          ],
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBGvXFyQ6d2nGmgn-LBw5ZVTccjW9f5cj"
+        },
+        {
+          "id": "LBSJhYnSVjb8F39h",
+          "top": 239.02378422489068,
+          "left": 108.75500444022185,
+          "width": 150.01621061432036,
+          "height": 150.01621061432036,
+          "rotation": 40.750193660279095,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "video",
+              "videoId": "VAFR_eYrlU0",
+              "imageBox": {
+                "top": 2.8665025649037915e-14,
+                "left": 2.8665025649037915e-14,
+                "width": 150.01621061432036,
+                "height": 150.01621061432036,
+                "rotation": 0
+              },
+              "recoloring": {
+                "#000000": "#a44f5c",
+                "#b64dff": "#636c50",
+                "#fbca00": "#efc6c4"
+              }
+            },
+            "isMediaReplaceable": false,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBGvXFyQ6d2nGmgn-LBSJhYnSVjb8F39h"
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBGvXFyQ6d2nGmgn"
+    },
+    {
+      "id": "LBcbq9qRmzYcfGQP",
+      "top": 2320.614374255895,
+      "left": -72.93737530322255,
+      "width": 378.7744622526993,
+      "height": 420.3264955283681,
+      "rotation": -73.99606955017416,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYSJ3jRdw",
+          "imageBox": {
+            "top": -320.6351381863987,
+            "left": -183.97259786169408,
+            "width": 736.5438910207955,
+            "height": 1041.97190595338,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": true,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBcbq9qRmzYcfGQP"
+    },
+    {
+      "id": "LBKcz3SSvqHYf0pd",
+      "top": 795.5637911566208,
+      "left": 815.1256349475218,
+      "width": 506.8541162587998,
+      "height": 724.7956567769727,
+      "rotation": 45,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYSJ3jRdw",
+          "imageBox": {
+            "top": -425.12675129671555,
+            "left": -246.1815085168404,
+            "width": 985.6005094665085,
+            "height": 1394.3066446917887,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": true,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBKcz3SSvqHYf0pd"
+    },
+    {
+      "id": "LBMKkNxC1ncPCwmF",
+      "top": 1627.946004977175,
+      "left": 992.6197539024629,
+      "width": 409.09183544600353,
+      "height": 578.654874736822,
+      "rotation": 53.229837177289156,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYSJ3jRdw",
+          "imageBox": {
+            "top": -346.2989991697147,
+            "left": -198.6978934202777,
+            "width": 795.4973798186446,
+            "height": 1125.3720669406111,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": true,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBMKkNxC1ncPCwmF"
+    },
+    {
+      "id": "LBlSH5R1CzNNbvw0",
+      "top": 2649.0334578845363,
+      "left": 468.12096520611027,
+      "width": 458.61615727675155,
+      "height": 648.7063589326732,
+      "rotation": -78.80282673887129,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYSJ3jRdw",
+          "imageBox": {
+            "top": -388.22167177903054,
+            "left": -222.7520973134188,
+            "width": 891.7996397029178,
+            "height": 1261.6086856982035,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": true,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBlSH5R1CzNNbvw0"
+    },
+    {
+      "id": "LBRfq7Y17qpXmXtY",
+      "top": 984.080108948461,
+      "left": -177.85953099676817,
+      "width": 1048.8211319654965,
+      "height": 1144.7077032270158,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "group",
+      "children": [
+        {
+          "id": "LBWKvD1r7wQng726",
+          "top": 1235.1764432527862,
+          "left": 68.44908059754914,
+          "width": 614.2591385074022,
+          "height": 778.7105008600928,
+          "rotation": -23.08680801910781,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHYhOR_mcE",
+              "imageBox": {
+                "top": -7.746031305883092e-14,
+                "left": 0,
+                "width": 614.2591385074022,
+                "height": 778.7105008600929,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBRfq7Y17qpXmXtY-LBWKvD1r7wQng726"
+        },
+        {
+          "id": "LBG8Phc1dCCYR436",
+          "top": 1093.0523386082086,
+          "left": -25.992175603053624,
+          "width": 745.0864211780677,
+          "height": 926.7632439075204,
+          "rotation": -23.08680801910781,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHYhIm2S8E",
+              "imageBox": {
+                "top": 0,
+                "left": -42.358095685865806,
+                "width": 829.8026125497993,
+                "height": 926.7632439075204,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBRfq7Y17qpXmXtY-LBG8Phc1dCCYR436"
+        },
+        {
+          "id": "LBgWVyjwDy4yFxfh",
+          "top": 1383.011351497524,
+          "left": 124.36091718622683,
+          "width": 419.7136748544479,
+          "height": 246.47609179066964,
+          "rotation": -27.038792176019122,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Thông tin\nbuổi lễ",
+              "formatting": {
+                "fontSize": 114.33276694342472,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#a44f5c",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 0.96,
+                "letterSpacing": 0,
+                "fontRef": "YAE2gr0Mbng,0"
+              }
+            }
+          ],
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBRfq7Y17qpXmXtY-LBgWVyjwDy4yFxfh"
+        },
+        {
+          "id": "LBZF7BdrvhLch3rB",
+          "top": 1604.7584688269706,
+          "left": 205.59144292333198,
+          "width": 352.7960351133075,
+          "height": 55.98768900207531,
+          "rotation": -27.256822260705647,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "CLICK HERE",
+              "formatting": {
+                "fontSize": 45.862772908516334,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "#page-1",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 0.96,
+                "letterSpacing": 0,
+                "fontRef": "YAFdJnPX3ZE,0"
+              }
+            }
+          ],
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBRfq7Y17qpXmXtY-LBZF7BdrvhLch3rB"
+        },
+        {
+          "id": "LB8gBwkn6LqJt7t7",
+          "top": 1629.822759151962,
+          "left": 330.4230807284432,
+          "width": 243.7850134583264,
+          "height": 220.9831456994439,
+          "rotation": -29.434913196250406,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHYOpqxGck",
+              "imageBox": {
+                "top": -22.801867758882377,
+                "left": -1.5492062611766183e-13,
+                "width": 243.7850134583264,
+                "height": 243.7850134583264,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBRfq7Y17qpXmXtY-LB8gBwkn6LqJt7t7"
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBRfq7Y17qpXmXtY"
+    },
+    {
+      "id": "LBV392CMCLCkh4c0",
+      "top": 1960.5276818681382,
+      "left": 37.25116325101692,
+      "width": 666.8625644551885,
+      "height": 811.133097648546,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "group",
+      "children": [
+        {
+          "id": "LB8FdxwYx1fp1Vxk",
+          "top": 1996.8505459537787,
+          "left": 86.36480822986425,
+          "width": 568.6352744974943,
+          "height": 738.4873694772652,
+          "rotation": -8.086483844493584,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHNgkUNgJo",
+              "imageBox": {
+                "top": 1.1293207322796711e-13,
+                "left": -1.1293207322796711e-13,
+                "width": 568.6352744974943,
+                "height": 738.4873694772652,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBV392CMCLCkh4c0-LB8FdxwYx1fp1Vxk"
+        },
+        {
+          "id": "LB4kJ07GXVvW2f5v",
+          "top": 2065.731024035965,
+          "left": 147.82211318562446,
+          "width": 406.69674192461275,
+          "height": 498.9179985029013,
+          "rotation": -13.101750425664232,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHa3-nufEc",
+              "imageBox": {
+                "top": -218.26501365678303,
+                "left": -330.6649884870956,
+                "width": 1285.8976926066061,
+                "height": 717.6916496860621,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBV392CMCLCkh4c0-LB4kJ07GXVvW2f5v"
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBV392CMCLCkh4c0"
+    },
+    {
+      "id": "LB0LvSTnPfjz7YfJ",
+      "top": 1582.8443808997176,
+      "left": 495.3990907162306,
+      "width": 813.1875902448121,
+      "height": 974.4766763974337,
+      "rotation": -29.27744443706403,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAF8SM0oFn0",
+          "imageBox": {
+            "top": 0,
+            "left": -14.867367419484367,
+            "width": 842.9223250837811,
+            "height": 974.4766763974349,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LB0LvSTnPfjz7YfJ"
+    },
+    {
+      "id": "LBvNwvzpLgJwqYTp",
+      "top": 1842.5592143789909,
+      "left": 608.7293559743152,
+      "width": 569.1974481999488,
+      "height": 449.89945213804185,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "group",
+      "children": [
+        {
+          "id": "LBMNRljHBTtxSBrX",
+          "top": 1894.4711634881878,
+          "left": 640.9564937165276,
+          "width": 504.7431727155241,
+          "height": 346.0755539196482,
+          "rotation": 12.882659781192652,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHYR5Nm9Cc",
+              "imageBox": {
+                "top": -375.9490187940553,
+                "left": -203.9813830220446,
+                "width": 836.715540548869,
+                "height": 836.715540548869,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBvNwvzpLgJwqYTp-LBMNRljHBTtxSBrX"
+        },
+        {
+          "id": "LBNVkSgMQnJbTrzW",
+          "top": 2047.4038308742797,
+          "left": 824.7710987075985,
+          "width": 137.11396273338298,
+          "height": 107.13059497740156,
+          "rotation": 11.430243947910194,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHYI5EXI1g",
+              "imageBox": {
+                "top": -13.276099131075762,
+                "left": -4.563559972855632e-14,
+                "width": 137.11396273338303,
+                "height": 137.11396273338303,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBvNwvzpLgJwqYTp-LBNVkSgMQnJbTrzW"
+        },
+        {
+          "id": "LB0ggHZbj4Gzym7w",
+          "top": 1984.5960245663048,
+          "left": 840.4402993633948,
+          "width": 140.67965144423704,
+          "height": 70.31112020791964,
+          "rotation": 13.679730300900758,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Rsvp",
+              "formatting": {
+                "fontSize": 58.943503228088815,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#f2f1eb",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAHNdQLKrkc,0"
+              }
+            }
+          ],
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBvNwvzpLgJwqYTp-LB0ggHZbj4Gzym7w"
+        },
+        {
+          "id": "LBHFvpSzqCNBX1X6",
+          "top": 1917.0307751654934,
+          "left": 843.8784034391564,
+          "width": 179.40248796601307,
+          "height": 53.45701096900091,
+          "rotation": 12.49415046147024,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Kindly",
+              "formatting": {
+                "fontSize": 45.818629817568066,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#beaf9a",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAE2gr0Mbng,0"
+              }
+            }
+          ],
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBvNwvzpLgJwqYTp-LBHFvpSzqCNBX1X6"
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBvNwvzpLgJwqYTp"
+    },
+    {
+      "id": "LBfqmMHJ52My4WkS",
+      "top": 2155.728926119244,
+      "left": 697.3166241978449,
+      "width": 303.6968064792268,
+      "height": 58.571700560311825,
+      "rotation": 13.76978399792621,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "text",
+      "textRegions": [
+        {
+          "characters": "CLICK HERE",
+          "formatting": {
+            "fontSize": 48.831144548449785,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#f2f1eb",
+            "textAlign": "center",
+            "decoration": "none",
+            "strikethrough": "none",
+            "link": "#page-2",
+            "listMarker": "none",
+            "listLevel": 0,
+            "lineHeight": 1.4,
+            "letterSpacing": 0,
+            "fontRef": "YAFdJnPX3ZE,0"
+          }
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBfqmMHJ52My4WkS"
+    },
+    {
+      "id": "LB09YxyJkPdqD0Bf",
+      "top": 1855.9229346244492,
+      "left": 1045.9379336843656,
+      "width": 189.74341653502387,
+      "height": 315.72812152949257,
+      "rotation": 9.390269206818106,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYhGBWjjw",
+          "imageBox": {
+            "top": 4.547473508864641e-13,
+            "left": -44.37124536295923,
+            "width": 315.72812152949257,
+            "height": 315.72812152949257,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LB09YxyJkPdqD0Bf"
+    },
+    {
+      "id": "LBn0mfSr25HHR4mF",
+      "top": 3099.5684613623926,
+      "left": 687.3568432391767,
+      "width": 110.94112023781156,
+      "height": 197.2286582005539,
+      "rotation": 147.1076148129687,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYhHboZeg",
+          "imageBox": {
+            "top": -1.4210854715202004e-14,
+            "left": -7.105427357601002e-15,
+            "width": 110.94112023781157,
+            "height": 197.22865820055392,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBn0mfSr25HHR4mF"
+    },
+    {
+      "id": "LB9bJmB8jmGtkHRf",
+      "top": 1630.7894688324343,
+      "left": 559.1221329139021,
+      "width": 110.94112023781156,
+      "height": 197.2286582005539,
+      "rotation": -16.087845543597183,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAHYhHboZeg",
+          "imageBox": {
+            "top": -1.4210854715202004e-14,
+            "left": -7.105427357601002e-15,
+            "width": 110.94112023781157,
+            "height": 197.22865820055392,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LB9bJmB8jmGtkHRf"
+    },
+    {
+      "id": "LBXQnR17hHsLdDCr",
+      "top": 1929.0147737338957,
+      "left": 77.57463479744865,
+      "width": 63.83558806493256,
+      "height": 74.22742798247975,
+      "rotation": -37.112625094137094,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "rect",
+      "fill": {
+        "media": {
+          "type": "image",
+          "mediaId": "MAFgWLVuGco",
+          "imageBox": {
+            "top": 7.105427357601002e-15,
+            "left": 1.4210854715202004e-14,
+            "width": 63.83558806493256,
+            "height": 74.22742798247975,
+            "rotation": 0
+          }
+        },
+        "isMediaReplaceable": true,
+        "flipX": false,
+        "flipY": false
+      },
+      "stroke": {
+        "weight": 0,
+        "color": {
+          "type": "solid",
+          "color": "#000000"
+        }
+      },
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBXQnR17hHsLdDCr"
+    },
+    {
+      "id": "LBQ3gqY1qwyYfCyw",
+      "top": 595.5750136124448,
+      "left": 406.3000725451973,
+      "width": 545.802149005908,
+      "height": 96.61386290346137,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "text",
+      "textRegions": [
+        {
+          "characters": "MỜI BẠN CHỨNG KIẾN NGÀY CHUNG ĐÔI CỦA",
+          "formatting": {
+            "fontSize": 34.75550308733397,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textAlign": "center",
+            "decoration": "none",
+            "strikethrough": "none",
+            "link": "",
+            "listMarker": "none",
+            "listLevel": 0,
+            "lineHeight": 1.7,
+            "letterSpacing": 0.089,
+            "fontRef": "YAEp1H09RMI,0"
+          }
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBQ3gqY1qwyYfCyw"
+    },
+    {
+      "id": "LBTk5vkvrKxT7Y9f",
+      "top": 722.5076662648737,
+      "left": 413.88966500817656,
+      "width": 530.6229640799494,
+      "height": 334.25986231776403,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "text",
+      "textRegions": [
+        {
+          "characters": "Ngọc Bích & \nQuang Phước",
+          "formatting": {
+            "fontSize": 91.98945772370428,
+            "fontWeight": "normal",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textAlign": "center",
+            "decoration": "none",
+            "strikethrough": "none",
+            "link": "",
+            "listMarker": "none",
+            "listLevel": 0,
+            "lineHeight": 1.22,
+            "letterSpacing": 0.089,
+            "fontRef": "YAHcUMWr2Tc,0"
+          }
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBTk5vkvrKxT7Y9f"
+    },
+    {
+      "id": "LBspFdG4cph4prDP",
+      "top": 2366.094230692411,
+      "left": 546.9835866217063,
+      "width": 922.4350932962376,
+      "height": 1004.7401374111276,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "group",
+      "children": [
+        {
+          "id": "LBThLNz0tSN7c94y",
+          "top": 2463.257608704613,
+          "left": 696.1919814359366,
+          "width": 624.0183036677774,
+          "height": 810.4133813867239,
+          "rotation": 26.80622440322791,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHNgkUNgJo",
+              "imageBox": {
+                "top": 1.2953675832236046e-13,
+                "left": -1.2953675832236046e-13,
+                "width": 624.0183036677774,
+                "height": 810.4133813867239,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBspFdG4cph4prDP-LBThLNz0tSN7c94y"
+        },
+        {
+          "id": "LBwlb17mpgv07YJl",
+          "top": 2534.3479045685444,
+          "left": 800.3118400305747,
+          "width": 445.5785624443758,
+          "height": 542.4632922163872,
+          "rotation": 21.52593882268281,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHa4JU5fd8",
+              "imageBox": {
+                "top": -224.39892112542788,
+                "left": 2.9145770622531104e-13,
+                "width": 445.5785624443761,
+                "height": 798.3490480526335,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBspFdG4cph4prDP-LBwlb17mpgv07YJl"
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBspFdG4cph4prDP"
+    },
+    {
+      "id": "LBxhCQnZHh33fZz9",
+      "top": 1153.6220156616973,
+      "left": 768.9757864727655,
+      "width": 599.1538132083124,
+      "height": 708.6920889602337,
+      "rotation": 31.10320996936731,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "group",
+      "children": [
+        {
+          "id": "LBDpxwfyj9hGMKWf",
+          "top": 1197.1657598236477,
+          "left": 829.2349218319337,
+          "width": 478.6355424899757,
+          "height": 621.6046006363321,
+          "rotation": 18.906902611073974,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHNgkUNgJo",
+              "imageBox": {
+                "top": 8.864173817837385e-14,
+                "left": -8.864173817837385e-14,
+                "width": 478.6355424899757,
+                "height": 621.6046006363321,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBxhCQnZHh33fZz9-LBDpxwfyj9hGMKWf"
+        },
+        {
+          "id": "LBs86Yf0YSmjL2yC",
+          "top": 1251.2464923241143,
+          "left": 906.1225096325845,
+          "width": 336.34190267431416,
+          "height": 414.94758018276707,
+          "rotation": 13.155969399407457,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAHa4Miu7M8",
+              "imageBox": {
+                "top": -39.287048601297535,
+                "left": -4.4320869089186925e-14,
+                "width": 336.34190267431427,
+                "height": 602.6282690693201,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": true,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBxhCQnZHh33fZz9-LBs86Yf0YSmjL2yC"
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBxhCQnZHh33fZz9"
+    },
+    {
+      "id": "LBj8jSLSGSGzRYSy",
+      "top": 1085.3321867592294,
+      "left": 442.6772070065328,
+      "width": 530.6229640799494,
+      "height": 49.161704104327214,
+      "rotation": 0,
+      "opacity": 1,
+      "isLocked": false,
+      "type": "text",
+      "textRegions": [
+        {
+          "characters": "27, THÁNG 2, 2027",
+          "formatting": {
+            "fontSize": 39.99560686511244,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#a44f5c",
+            "textAlign": "center",
+            "decoration": "none",
+            "strikethrough": "none",
+            "link": "",
+            "listMarker": "none",
+            "listLevel": 0,
+            "lineHeight": 1.7,
+            "letterSpacing": 0.089,
+            "fontRef": "YAFdJnPX3ZE,0"
+          }
+        }
+      ],
+      "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg-LBj8jSLSGSGzRYSy"
+    }
+  ],
+  "locator_id": "PBdTQHyRJ3tC57Lw-PBB8z049LYQXpRXg"
+}

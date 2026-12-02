@@ -1,0 +1,41 @@
+.mobile-invitation { display: none; }
+
+@media (max-width: 900px) {
+  .view.invitation {
+    display: flex;
+    justify-content: flex-start;
+    min-height: 100svh;
+    padding: 0 0 calc(88px + env(safe-area-inset-bottom));
+    background: #ddd9c7;
+  }
+  .view.invitation > .page-shell { display: none; }
+  .mobile-invitation {
+    display: block;
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .mobile-invitation-art {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform-origin: 0 0;
+  }
+  .mobile-invitation-background {
+    position: absolute;
+    max-width: none;
+    pointer-events: none;
+  }
+  .mobile-invitation [data-source-id="music-control"] { border-radius: 50%; }
+  .mobile-details > .event-details { padding: 28px 18px 40px; }
+  .mobile-details .event-paper { padding: 36px 20px; }
+  .mobile-details > .event-details h2 { margin: 12px 0 20px; }
+  .mobile-details .event-time { margin-top: 24px; }
+  .mobile-details > .mobile-dress { padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
+  .view.rsvp > .page-shell { padding-left: 14px; padding-right: 14px; }
+  .view.rsvp .form-frame-mobile { max-width: 560px; padding-left: 24px; padding-right: 24px; }
+  .view.rsvp .rsvp-form h1 { font-size: 21px; line-height: 1.4; }
+}

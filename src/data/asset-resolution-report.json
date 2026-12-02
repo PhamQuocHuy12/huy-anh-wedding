@@ -1,0 +1,496 @@
+[
+  {
+    "asset": "coverIvoryDrapery",
+    "file": "assets/backgrounds/cover-ivory-drapery.webp",
+    "pdfObject": 212,
+    "previous": [
+      2400,
+      1792
+    ],
+    "embedded": [
+      1920,
+      1434
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "invitationVintageFloral",
+    "file": "assets/backgrounds/invitation-vintage-floral.webp",
+    "pdfObject": 220,
+    "previous": [
+      1200,
+      720
+    ],
+    "embedded": [
+      1200,
+      720
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "storyBlushPaper",
+    "file": "assets/backgrounds/story-blush-paper.webp",
+    "pdfObject": 291,
+    "previous": [
+      1080,
+      1920
+    ],
+    "embedded": [
+      1080,
+      1920
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "dresscodeBotanicalPaper",
+    "file": "assets/backgrounds/dresscode-botanical-paper.webp",
+    "pdfObject": 306,
+    "previous": [
+      674,
+      1200
+    ],
+    "embedded": [
+      674,
+      1200
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "countdownPinkBunnies",
+    "file": "assets/backgrounds/countdown-pink-bunnies.webp",
+    "pdfObject": 310,
+    "previous": [
+      2399,
+      1339
+    ],
+    "embedded": [
+      2202,
+      1229
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "rsvpIvoryPaper",
+    "file": "assets/backgrounds/rsvp-ivory-paper.webp",
+    "pdfObject": 332,
+    "previous": [
+      126,
+      200
+    ],
+    "embedded": [
+      1620,
+      2580
+    ],
+    "status": "upgraded"
+  },
+  {
+    "asset": "oliveEnvelopeClosed",
+    "file": "assets/decorations/olive-envelope-closed.webp",
+    "pdfObject": 213,
+    "previous": [
+      1600,
+      1600
+    ],
+    "embedded": [
+      1229,
+      1229
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "oliveEnvelopeOpenBack",
+    "file": "assets/decorations/olive-envelope-open-back.webp",
+    "pdfObject": 492,
+    "previous": [
+      1600,
+      1600
+    ],
+    "embedded": [
+      1229,
+      1229
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "envelopeFloralInsert",
+    "file": "assets/decorations/envelope-floral-insert.webp",
+    "pdfObject": 746,
+    "previous": [
+      735,
+      447
+    ],
+    "embedded": [
+      735,
+      447
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "hangingOrchidSprig",
+    "file": "assets/decorations/hanging-orchid-sprig.webp",
+    "pdfObject": 222,
+    "previous": [
+      800,
+      800
+    ],
+    "embedded": [
+      512,
+      512
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "pinkInvitationOval",
+    "file": "assets/decorations/pink-invitation-oval.webp",
+    "pdfObject": 497,
+    "previous": [
+      631,
+      800
+    ],
+    "embedded": [
+      442,
+      560
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "oliveOrnateOvalFrame",
+    "file": "assets/decorations/olive-ornate-oval-frame.webp",
+    "pdfObject": 224,
+    "previous": [
+      675,
+      1200
+    ],
+    "embedded": [
+      473,
+      840
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "pinkFlowerLarge",
+    "file": "assets/decorations/pink-flower-large.webp",
+    "pdfObject": 225,
+    "previous": [
+      800,
+      800
+    ],
+    "embedded": [
+      308,
+      308
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "pinkFlowerCluster",
+    "file": "assets/decorations/pink-flower-cluster.webp",
+    "pdfObject": 226,
+    "previous": [
+      695,
+      693
+    ],
+    "embedded": [
+      278,
+      278
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "iridescentBubble",
+    "file": "assets/decorations/iridescent-bubble.webp",
+    "pdfObject": 227,
+    "previous": [
+      150,
+      150
+    ],
+    "embedded": [
+      150,
+      150
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "oliveEnvelopeFront",
+    "file": "assets/decorations/olive-envelope-front.webp",
+    "pdfObject": 504,
+    "previous": [
+      1024,
+      1024
+    ],
+    "embedded": [
+      820,
+      820
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "vinylRecord",
+    "file": "assets/decorations/vinyl-record.webp",
+    "pdfObject": 508,
+    "previous": [
+      800,
+      800
+    ],
+    "embedded": [
+      570,
+      570
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "pinkLily",
+    "file": "assets/decorations/pink-lily.webp",
+    "pdfObject": 512,
+    "previous": [
+      1131,
+      1599
+    ],
+    "embedded": [
+      1080,
+      1528
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "pinkCeremonyCard",
+    "file": "assets/decorations/pink-ceremony-card.webp",
+    "pdfObject": 519,
+    "previous": [
+      1199,
+      1520
+    ],
+    "embedded": [
+      600,
+      760
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "ribbonBowFrame",
+    "file": "assets/decorations/ribbon-bow-frame.webp",
+    "pdfObject": 520,
+    "previous": [
+      736,
+      822
+    ],
+    "embedded": [
+      736,
+      822
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "bunnyHeartSticker",
+    "file": "assets/decorations/bunny-heart-sticker-hd.png",
+    "pdfObject": 301,
+    "previous": [
+      194,
+      199
+    ],
+    "embedded": [
+      197,
+      202
+    ],
+    "status": "ai-restored",
+    "generated": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "asset": "paperPhotoFrame",
+    "file": "assets/decorations/photo-frame-paper.webp",
+    "pdfObject": 237,
+    "previous": [
+      618,
+      800
+    ],
+    "embedded": [
+      513,
+      665
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "ornateRsvpOvalFrame",
+    "file": "assets/decorations/ornate-rsvp-oval-frame.webp",
+    "pdfObject": 240,
+    "previous": [
+      1383,
+      1600
+    ],
+    "embedded": [
+      942,
+      1090
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "blossomSpray",
+    "file": "assets/decorations/blossom-spray.webp",
+    "pdfObject": 242,
+    "previous": [
+      650,
+      650
+    ],
+    "embedded": [
+      390,
+      390
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "botanicalBranch",
+    "file": "assets/decorations/botanical-branch.webp",
+    "pdfObject": 243,
+    "previous": [
+      450,
+      800
+    ],
+    "embedded": [
+      203,
+      360
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "pinkButterfly",
+    "file": "assets/decorations/pink-butterfly.webp",
+    "pdfObject": 244,
+    "previous": [
+      172,
+      200
+    ],
+    "embedded": [
+      238,
+      276
+    ],
+    "status": "upgraded"
+  },
+  {
+    "asset": "happilyEverAfterBunnies",
+    "file": "assets/decorations/happily-ever-after-bunnies.webp",
+    "pdfObject": 307,
+    "previous": [
+      800,
+      800
+    ],
+    "embedded": [
+      820,
+      820
+    ],
+    "status": "upgraded"
+  },
+  {
+    "asset": "creamScheduleFrame",
+    "file": "assets/decorations/cream-schedule-frame.webp",
+    "pdfObject": 318,
+    "previous": [
+      686,
+      337
+    ],
+    "embedded": [
+      481,
+      236
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "weddingBunniesLineArt",
+    "file": "assets/decorations/wedding-bunnies-line-art.webp",
+    "pdfObject": 324,
+    "previous": [
+      200,
+      200
+    ],
+    "embedded": [
+      820,
+      820
+    ],
+    "status": "upgraded"
+  },
+  {
+    "asset": "ivoryRsvpFormFrame",
+    "file": "assets/decorations/ivory-rsvp-form-frame.webp",
+    "pdfObject": 333,
+    "previous": [
+      137,
+      200
+    ],
+    "embedded": [
+      882,
+      1284
+    ],
+    "status": "upgraded"
+  },
+  {
+    "asset": "burgundyCallaLily",
+    "file": "assets/decorations/burgundy-calla-lily.webp",
+    "pdfObject": 215,
+    "previous": [
+      243,
+      799
+    ],
+    "embedded": [
+      460,
+      1514
+    ],
+    "status": "upgraded"
+  },
+  {
+    "asset": "lacePhotoFrame",
+    "file": "assets/decorations/lace-photo-frame.webp",
+    "pdfObject": 698,
+    "previous": [
+      133,
+      200
+    ],
+    "embedded": [
+      789,
+      1189
+    ],
+    "status": "upgraded"
+  },
+  {
+    "asset": "weddingPhoto3",
+    "file": "assets/photos/wedding-03.webp",
+    "pdfObject": 620,
+    "previous": [
+      446,
+      800
+    ],
+    "embedded": [
+      429,
+      768
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "weddingPhoto2",
+    "file": "assets/photos/wedding-02.webp",
+    "pdfObject": 617,
+    "previous": [
+      446,
+      800
+    ],
+    "embedded": [
+      429,
+      768
+    ],
+    "status": "kept-existing"
+  },
+  {
+    "asset": "weddingPhoto1",
+    "file": "assets/photos/wedding-01.webp",
+    "pdfObject": 596,
+    "previous": [
+      1599,
+      892
+    ],
+    "embedded": [
+      768,
+      429
+    ],
+    "status": "kept-existing"
+  }
+]
