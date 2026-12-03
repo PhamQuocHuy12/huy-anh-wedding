@@ -1,21 +1,58 @@
-import { useId } from 'react';
+import { useEffect, useId, useState } from 'react';
 import { asset } from '../data/assets';
 import { casualPhotos } from '../data/casual-photos';
-import { weddingPhotoStyle } from '../data/photo-crops';
+import { weddingPhotoCrops } from '../data/photo-crops';
 
 // The frame has transparent margins outside the paper. Crop those margins
 // and place the photo inside its actual opening, with a small underlap.
 const opening = { x: 41.5, y: 54, width: 234, height: 238 };
 
+function FramedPhoto({ assetKey, x, y, width, height, position = '50% 50%', rotation = 0, zoom = 1, clipPath, label }) {
+  const href = asset(assetKey);
+  const [image, setImage] = useState(null);
+
+  // SVG images keep the crop in the frame's coordinate system in Safari.
+  // Read the intrinsic ratio so replacement JPGs can have any dimensions.
+  useEffect(() => {
+    const source = new Image();
+    source.onload = () => setImage({ href, ratio: source.naturalWidth / source.naturalHeight });
+    source.src = href;
+    return () => { source.onload = null; };
+  }, [href]);
+
+  if (image?.href !== href) return null;
+
+  const quarterTurn = Math.abs(rotation) % 180 === 90;
+  const cropWidth = quarterTurn ? height : width;
+  const cropHeight = quarterTurn ? width : height;
+  const [focusX, focusY] = position.trim().split(/\s+/).map(value => parseFloat(value) / 100);
+  const imageWidth = Math.max(cropWidth, cropHeight * image.ratio);
+  const imageHeight = Math.max(cropHeight, cropWidth / image.ratio);
+  const originX = cropWidth * focusX;
+  const originY = cropHeight * focusY;
+  const pivotX = (width - cropWidth) / 2 + originX;
+  const pivotY = (height - cropHeight) / 2 + originY;
+
+  return <g clipPath={clipPath}>
+    <svg x={x} y={y} width={width} height={height} overflow="hidden">
+      <g transform={`translate(${pivotX} ${pivotY}) rotate(${rotation}) scale(${zoom}) translate(${-originX} ${-originY})`}>
+        <svg width={cropWidth} height={cropHeight} overflow="hidden">
+          <image href={href} aria-label={label} x={(cropWidth - imageWidth) * focusX} y={(cropHeight - imageHeight) * focusY} width={imageWidth} height={imageHeight} />
+        </svg>
+      </g>
+    </svg>
+  </g>;
+}
+
 export function CasualPhotoOpening({ photo, index }) {
-  const quarterTurn = Math.abs(photo.imageRotation) % 180 === 90;
-  const width = quarterTurn ? opening.height : opening.width;
-  const height = quarterTurn ? opening.width : opening.height;
-  return <foreignObject x={opening.x} y={opening.y} width={opening.width} height={opening.height}>
-      <div xmlns="http://www.w3.org/1999/xhtml" style={{ position: 'relative', width: '100%', height: '100%', overflow: 'hidden' }}>
-        <img src={asset(photo.asset)} alt={`Khoảnh khắc đời thường ${index + 1}`} draggable={false} style={{ position: 'absolute', left: (opening.width - width) / 2, top: (opening.height - height) / 2, width, height, maxWidth: 'none', objectFit: 'cover', objectPosition: photo.position, transformOrigin: photo.position, transform: `rotate(${photo.imageRotation}deg) scale(${photo.zoom || 1})` }} />
-      </div>
-    </foreignObject>;
+  return <FramedPhoto
+    {...opening}
+    assetKey={photo.asset}
+    position={photo.position}
+    rotation={photo.imageRotation}
+    zoom={photo.zoom || 1}
+    label={`Khoảnh khắc đời thường ${index + 1}`}
+  />;
 }
 
 function CasualPhoto({ photo, index }) {
@@ -28,11 +65,7 @@ function CasualPhoto({ photo, index }) {
 }
 
 export function PortraitPhoto({ assetKey, ...geometry }) {
-  return <foreignObject {...geometry}>
-    <div xmlns="http://www.w3.org/1999/xhtml" style={{ position: 'relative', width: '100%', height: '100%', overflow: 'hidden' }}>
-      <img src={asset(assetKey)} alt="" draggable={false} style={{ position: 'absolute', maxWidth: 'none', ...weddingPhotoStyle(assetKey) }} />
-    </div>
-  </foreignObject>;
+  return <FramedPhoto {...geometry} assetKey={assetKey} position={weddingPhotoCrops[assetKey]?.position} />;
 }
 
 // Keep the photographs as separate, full-resolution files instead of enlarging
@@ -43,12 +76,12 @@ export default function StoryCollage({ className = '', style }) {
     <defs><clipPath id={id}><ellipse cx="114.5" cy="163" rx="67.5" ry="99" /></clipPath></defs>
     <image href={asset('pinkLily')} x="327" y="55" width="145" height="205" transform="rotate(12 400 158)" />
     <g transform="translate(19 20) rotate(-12 97.5 146)">
-      <PortraitPhoto assetKey="weddingPhoto2" x="31" y="28" width="135" height="233" />
+      <PortraitPhoto assetKey="weddingPhoto2" x={31} y={28} width={135} height={233} />
       <image href={asset('lacePortraitFrame')} width="195" height="292" />
     </g>
     <image href={asset('blossomSpray')} x="145" y="15" width="110" height="110" transform="rotate(-10 200 70)" />
     <g transform="translate(223 169) rotate(8 115 153)">
-      <PortraitPhoto assetKey="weddingPhoto4" x="47" y="64" width="135" height="198" clipPath={`url(#${id})`} />
+      <PortraitPhoto assetKey="weddingPhoto4" x={47} y={64} width={135} height={198} clipPath={`url(#${id})`} />
       <image href={asset('ovalPortraitFrame')} width="230" height="307" />
     </g>
     <image href={asset('bunnyHeartSticker')} x="4" y="235" width="82" height="84" transform="rotate(-12 45 277)" />

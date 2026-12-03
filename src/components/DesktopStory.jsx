@@ -15,8 +15,8 @@ export default function DesktopStory() {
       {board.elements.map((element, index) => <g key={index} transform={element.transform} data-desktop-casual-photo={element.slot}>
         {element.kind === 'casual' && <CasualPhotoOpening photo={desktopCasualPhotos.find(photo => photo.asset === element.photoAsset)} index={element.slot - 1} />}
         {element.kind === 'portrait' && (element.asset === 'ovalPortraitFrame'
-          ? <PortraitPhoto assetKey={element.photoAsset} x="90" y="120" width="259" height="372" clipPath={`url(#${ovalClip})`} />
-          : <PortraitPhoto assetKey={element.photoAsset} x="51" y="46" width="222" height="383" />)}
+          ? <PortraitPhoto assetKey={element.photoAsset} x={90} y={120} width={259} height={372} clipPath={`url(#${ovalClip})`} />
+          : <PortraitPhoto assetKey={element.photoAsset} x={51} y={46} width={222} height={383} />)}
         <image href={asset(element.asset)} width={element.width} height={element.height} />
       </g>)}
       <g fill="#4e542a" textAnchor="middle">
