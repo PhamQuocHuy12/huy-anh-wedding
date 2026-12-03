@@ -1,0 +1,67 @@
+.view.gifts {
+  padding: 38px 22px calc(110px + env(safe-area-inset-bottom));
+  background: #4e542a url('/assets/backgrounds/rsvp-ivory-paper.webp') center/cover fixed;
+}
+.gift-page { width: 100%; max-width: 660px; margin: auto; text-align: center; color: #f1ede4; }
+.gift-header { margin: 0 auto 44px; }
+.gift-overline { font: 400 12px/1.6 CormorantGaramond, Georgia, serif; letter-spacing: 2px; margin-bottom: 12px; text-transform: uppercase; }
+.gift-header h1 { font: 400 clamp(40px, 8vw, 60px)/1.25 GreatVibes, Georgia, serif; text-wrap: balance; }
+.gift-paper { position: relative; isolation: isolate; padding: 64px 72px 38px; color: #41472b; background: url('/assets/decorations/ivory-rsvp-form-frame.webp') center/100% 100% no-repeat; filter: drop-shadow(0 16px 18px #20281124); }
+.gift-flower { position: absolute; left: -18px; top: -28px; width: 116px; height: 116px; object-fit: contain; pointer-events: none; }
+.gift-butterfly { position: absolute; right: -5px; top: -22px; width: 80px; height: 80px; object-fit: contain; transform: rotate(-12deg); pointer-events: none; }
+.gift-recipient-heading { font: 500 16px/1.5 CormorantGaramond, Georgia, serif; margin-bottom: 10px; color: #a44f5c; }
+.gift-intro { max-width: 440px; margin: 0 auto 24px; color: #a44f5c; font-size: 21px; font-weight: 600; line-height: 1.45; text-wrap: pretty; }
+.gift-recipients { display: flex; gap: 5px; padding: 4px; border: 1px solid #a44f5c20; background: #a44f5c0c; border-radius: 9px; max-width: 300px; margin: 0 auto 24px; }
+.gift-recipients button { flex: 1; min-width: 0; min-height: 44px; padding: 10px 12px; border-radius: 6px; background: transparent; font-size: 17px; font-weight: 500; }
+.gift-recipients button[aria-pressed=true] { background: #a44f5c; color: #faf7ed; box-shadow: 0 3px 7px #a44f5c25; }
+.gift-content { display: grid; grid-template-columns: 240px minmax(0, 1fr); align-items: center; gap: 24px; }
+.gift-qr-group { min-width: 0; }
+.gift-qr-card { width: min(240px, 100%); padding: 12px; background: #fff; border: 1px solid #4e542a14; border-radius: 12px; margin: auto; box-shadow: 0 5px 18px #4147250c; }
+.gift-qr-image { width: 100%; height: auto; }
+.gift-qr-download { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 16px; margin-top: 5px; color: var(--olive); font-size: 17px; text-underline-offset: 4px; }
+.gift-qr-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; min-height: 178px; background: #faf9f4; border: 1px dashed #858b6c; border-radius: 6px; color: #61634e; }
+.gift-qr-placeholder svg { width: 34px; height: 34px; color: #a66c76; }
+.gift-qr-placeholder p { font-size: 17px; line-height: 1.4; }
+.gift-qr-group figcaption { font-size: 14px; color: #61634e; margin-top: 9px; }
+.gift-bank-details { min-width: 0; text-align: left; }
+.gift-recipient-label { font: 400 10px/1.6 Georgia, serif; letter-spacing: 1.8px; color: #61634e; margin-bottom: 5px; }
+.gift-bank-details h3 { font-size: 20px; font-weight: 600; line-height: 1.4; letter-spacing: 1px; overflow-wrap: anywhere; margin-bottom: 3px; }
+.gift-bank-name, .gift-account-number, .gift-pending { font-size: 17px; color: #61634e; overflow-wrap: anywhere; }
+.gift-bank-name { font-weight: 600; color: #a44f5c; margin: 4px 0; }
+.gift-account-number { user-select: all; font-size: 22px; font-weight: 600; letter-spacing: 1px; font-variant-numeric: lining-nums tabular-nums; }
+.gift-copy { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; max-width: 280px; min-height: 48px; padding: 11px 12px; margin-top: 16px; background: #a44f5c; color: #faf7ed; border-radius: 9px; font-size: 17px; font-weight: 500; }
+.gift-copy:disabled { background: #dbc6c7; color: #68464a; cursor: default; }
+.gift-copy svg { width: 17px; height: 17px; flex: none; }
+.gift-copy-status { margin-top: 8px; font-size: 15px; color: #61634e; }
+.gift-copy-status:empty { display: none; }
+.gift-divider { display: flex; align-items: center; justify-content: center; gap: 12px; max-width: 190px; margin: 26px auto 16px; color: #b7737b; }
+.gift-divider svg { width: 24px; height: 24px; }
+.gift-divider::before, .gift-divider::after { content: ''; flex: 1; height: 1px; background: #4e542a26; }
+.gift-thanks { font-size: 17px; font-style: italic; line-height: 1.45; color: #61634e; text-wrap: balance; }
+.gift-bunnies { width: 85px; height: 72px; object-fit: contain; margin: 18px 0 0; }
+.gift-footnote { font: 400 10px/1.5 Georgia, serif; letter-spacing: 2px; color: #c5ccaa; margin-top: 26px; }
+.hotspot[data-source-id="gift-link"] { border-radius: 50%; }
+@media (max-width: 720px) {
+  .gift-paper { padding: 62px 40px 38px; }
+  .gift-content { grid-template-columns: minmax(0, 1fr); gap: 19px; }
+  .gift-bank-details { text-align: center; }
+}
+@media (max-width: 380px) {
+  .view.gifts { padding: 30px 12px calc(110px + env(safe-area-inset-bottom)); }
+  .gift-header { margin-bottom: 28px; }
+  .gift-paper { padding: 58px 28px 30px; }
+  .gift-flower { left: -4px; top: -20px; width: 90px; height: 90px; }
+  .gift-butterfly { right: -1px; top: -14px; width: 62px; height: 62px; }
+  .gift-intro { font-size: 19px; margin-bottom: 20px; }
+  .gift-recipients { margin-bottom: 20px; }
+  .gift-qr-card { width: min(240px, 100%); padding: 12px; }
+  .gift-qr-placeholder { min-height: 162px; }
+  .gift-bank-details h3 { font-size: 18px; }
+  .gift-copy { padding: 12px 9px; font-size: 16px; }
+  .gift-thanks { font-size: 16px; }
+}
+@media (max-width: 900px) {
+  .view.gifts { background-attachment: scroll; }
+  .navigation { grid-template-columns: repeat(4, minmax(0, 1fr)) 44px; }
+  .navigation button { white-space: normal; min-height: 52px; font-size: 14px; line-height: 1.15; overflow-wrap: normal; }
+}

@@ -27,6 +27,8 @@ jobs:
         run: npm ci
       - name: Verify named assets
         run: npm run check
+      - name: Verify RSVP submission behavior
+        run: npm run test:rsvp
       - name: Build
         run: npm run build
       - name: Configure Pages

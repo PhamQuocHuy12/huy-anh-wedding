@@ -1,0 +1,9 @@
+.view.rsvp .rsvp-form > fieldset.rsvp-fields {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.rsvp-form fieldset.rsvp-fields:disabled { opacity: .7; }
+.rsvp-form .submit:disabled { cursor: default; opacity: .75; }
+.rsvp-form .rsvp-result[role=alert] { color: #914253; }

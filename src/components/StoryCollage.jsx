@@ -81,7 +81,7 @@ export default function StoryCollage({ className = '', style }) {
     </g>
     <image href={asset('blossomSpray')} x="145" y="15" width="110" height="110" transform="rotate(-10 200 70)" />
     <g transform="translate(223 169) rotate(8 115 153)">
-      <PortraitPhoto assetKey="weddingPhoto4" x={47} y={64} width={135} height={198} clipPath={`url(#${id})`} />
+      <PortraitPhoto assetKey="weddingPhoto6" x={47} y={64} width={135} height={198} clipPath={`url(#${id})`} />
       <image href={asset('ovalPortraitFrame')} width="230" height="307" />
     </g>
     <image href={asset('bunnyHeartSticker')} x="4" y="235" width="82" height="84" transform="rotate(-12 45 277)" />

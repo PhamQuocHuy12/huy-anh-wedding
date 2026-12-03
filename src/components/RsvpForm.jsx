@@ -1,11 +1,18 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { copy, wedding, safeHttps } from '../data/wedding';
+import { newRsvpId, rsvpEndpoint, sendRsvp } from '../services/rsvp';
 
 export default function RsvpForm() {
   const [result, setResult] = useState('');
-  const externalForm = safeHttps(wedding.rsvpUrl);
-  function submit(event) {
+  const [state, setState] = useState('idle');
+  const endpoint = rsvpEndpoint(wedding.rsvpScriptUrl);
+  const externalForm = !endpoint && safeHttps(wedding.rsvpUrl);
+  const attempt = useRef(null);
+  const request = useRef(null);
+  useEffect(() => () => attempt.current?.abort(), []);
+  async function submit(event) {
     event.preventDefault();
+    if (attempt.current || state === 'success') return;
     const data = new FormData(event.currentTarget);
     const name = String(data.get('name') || '').trim();
     if (!name) {
@@ -14,11 +21,32 @@ export default function RsvpForm() {
       field.reportValidity();
       return;
     }
-    setResult(`Cảm ơn ${name}! Đây là bản xem trước; phản hồi của bạn chưa được gửi hoặc lưu trữ.`);
+    if (!endpoint) {
+      setState('error');
+      setResult('Biểu mẫu đang được kết nối. Phản hồi của bạn chưa được gửi hoặc lưu.');
+      return;
+    }
+    const payload = { name, side: String(data.get('side') || ''), attendance: String(data.get('attendance') || ''), guests: String(data.get('guests') || ''), message: String(data.get('message') || '').trim(), website: String(data.get('website') || '') };
+    const key = JSON.stringify(payload);
+    if (request.current?.key !== key) request.current = { key, id: newRsvpId() };
+    const controller = new AbortController();
+    attempt.current = controller;
+    setState('sending'); setResult('Đang gửi xác nhận của bạn…');
+    try {
+      await sendRsvp(endpoint, payload, request.current.id, { signal: controller.signal });
+      setState('success');
+      setResult(`Cảm ơn ${name}! Chúng mình đã nhận được xác nhận của bạn. 🤍`);
+    } catch (error) {
+      if (error.name !== 'AbortError') { setState('error'); setResult(error.message); }
+    } finally { if (attempt.current === controller) attempt.current = null; }
   }
-  return <form className="rsvp-form" onSubmit={submit}>
+  function edited() {
+    if (state !== 'sending') { setState('idle'); setResult(''); }
+  }
+  return <form className="rsvp-form" onSubmit={submit} onChange={edited} aria-busy={state === 'sending'}>
     <h1>{copy.rsvpIntroduction}</h1>
-    {externalForm ? <a className="live-rsvp" href={externalForm} target="_blank" rel="noopener noreferrer">RSVP</a> : <>
+    {externalForm ? <a className="live-rsvp" href={externalForm} target="_blank" rel="noopener noreferrer">Xác nhận tham dự</a> : <>
+      <fieldset className="rsvp-fields" disabled={state === 'sending'}>
       <label htmlFor="guest-name">Tên của bạn*</label>
       <input id="guest-name" name="name" autoComplete="name" maxLength={100} required onInput={(event) => event.target.setCustomValidity('')} />
       <fieldset><legend>Bạn là bạn của</legend>
@@ -33,9 +61,11 @@ export default function RsvpForm() {
       <input id="guest-count" name="guests" type="number" min="0" max="20" inputMode="numeric" required />
       <label htmlFor="guest-message">Lời nhắn gửi</label>
       <textarea id="guest-message" name="message" rows="2" maxLength={1000} />
-      <button className="submit" type="submit">RSVP</button>
-      <p className="preview-notice">{copy.previewNotice}</p>
-      <p className="rsvp-result" role="status" hidden={!result}>{result}</p>
+      <div hidden aria-hidden="true"><label htmlFor="guest-website">Website</label><input id="guest-website" name="website" type="text" autoComplete="off" tabIndex={-1} /></div>
+      </fieldset>
+      <button className="submit" type="submit" disabled={state === 'sending' || state === 'success'}>{state === 'sending' ? 'Đang gửi…' : state === 'success' ? 'Đã xác nhận' : 'Xác nhận tham dự'}</button>
+      {!endpoint && <p className="preview-notice">{copy.previewNotice}</p>}
+      <p className="rsvp-result" role={state === 'error' ? 'alert' : 'status'} hidden={!result}>{result}</p>
     </>}
   </form>;
 }

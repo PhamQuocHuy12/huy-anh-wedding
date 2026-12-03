@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 
 const aliases = { home: 'invitation', album: 'invitation', ceremony: 'details' };
-const validRoutes = ['cover', 'invitation', 'details', 'rsvp'];
+const validRoutes = ['cover', 'invitation', 'details', 'rsvp', 'gifts'];
 function readRoute() {
   const name = location.hash.slice(1);
   return aliases[name] || (validRoutes.includes(name) ? name : 'cover');

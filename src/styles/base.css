@@ -463,12 +463,6 @@ dialog button{
   margin:20px auto;
   max-height:350px;
   object-fit:contain}
-.mobile-story .story-copy{
-  text-align:left;
-  color:var(--rose);
-  font:16px/1.9 CormorantGaramond,Georgia,serif}
-.mobile-story .story-copy p{
-  margin-bottom:17px}
 .mobile-dress{
   padding:35px 27px 45px;
   text-align:center;
@@ -496,57 +490,6 @@ dialog button{
   font:700 26px CormorantGaramond,serif;
   letter-spacing:.06em;
   margin-top:16px}
-.mobile-schedule{
-  padding:35px 20px 85px;
-  text-align:center;
-  background:#ded9c2 url('/assets/backgrounds/invitation-vintage-floral.webp') center/auto 100%;
-  color:var(--rose)}
-.mobile-schedule h2{
-  font:21px/1.4 CormorantGaramond,serif;
-  margin-bottom:28px}
-.schedule-list{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:24px 12px}
-.schedule-item{
-  background:url('/assets/decorations/cream-schedule-frame.webp') center/100% 100%;
-  padding:23px 4px 17px;
-  position:relative;
-  min-height:132px}
-.schedule-item>img{
-  width:40px;
-  height:40px;
-  object-fit:contain;
-  margin:0 auto 5px}
-.schedule-item>b{
-  font:700 19px CormorantGaramond,serif}
-.schedule-item>p{
-  font-size:13px;
-  margin-top:2px}
-.schedule-item:last-child{
-  grid-column:1/3;
-  width:55%;
-  margin:auto}
-.schedule-item .seal{
-  position:absolute;
-  width:35px;
-  height:35px;
-  top:-17px;
-  left:calc(50% - 17px)}
-.mobile-venue{
-  margin-top:35px;
-  font:16px/1.7 CormorantGaramond,serif}
-.mobile-venue h3{
-  font:700 23px CormorantGaramond,serif;
-  margin-bottom:15px}
-.mobile-map{
-  margin:25px auto 0;
-  padding:25px 15px;
-  max-width:300px;
-  border:5px double #d0c7ad;
-  background:#f2eee2;
-  color:var(--olive);
-  font-size:14px}
 .view.rsvp>.page-shell{
   height:auto!important;
   min-height:100svh;

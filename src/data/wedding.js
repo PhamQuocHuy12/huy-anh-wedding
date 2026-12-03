@@ -13,7 +13,9 @@ export const wedding = {
   venue: 'Nhà hàng Thúy Nga Plaza',
   address: '463 Đội Cấn, Ngọc Hà, Hà Nội',
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Th%C3%BAy%20Nga%20Plaza%2C%20463%20%C4%90%E1%BB%99i%20C%E1%BA%A5n%2C%20Ng%E1%BB%8Dc%20H%C3%A0%2C%20H%C3%A0%20N%E1%BB%99i',
-  // Optional real RSVP form. Empty keeps the local preview form (no data is sent).
+  // Deploy apps-script/Code.gs, then paste its /exec URL here. See RSVP-SETUP.md.
+  rsvpScriptUrl: 'https://script.google.com/macros/s/AKfycbwsCdBGVOiGlVqeUKuQSJsH1SWOITmB2bFqCaQHi9pxjDpqi5fmwga34iW8WmtHxad5/exec',
+  // Optional external-form fallback. Leave empty to keep the designed form.
   rsvpUrl: '',
   music: 'weddingBackgroundMusic',
   waxSeal: 'huyAnhWaxSeal',

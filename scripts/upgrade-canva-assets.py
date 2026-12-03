@@ -28,6 +28,8 @@ candidates = {
 }
 report = []
 for key, xref in candidates.items():
+    if key not in manifest:
+        continue
     target = root / 'public' / manifest[key]
     original = source / 'before' / target.name
     current = Image.open(original if original.exists() else target)
@@ -45,7 +47,7 @@ for key, xref in candidates.items():
     print(f'{key}: {before} -> {after}: {report[-1]["status"]}')
 output = root / 'output'
 output.mkdir(exist_ok=True)
-(root / 'src/data/asset-resolution-report.json').write_text(json.dumps(report, indent=2)+'\n')
+(source / 'asset-resolution-report.json').write_text(json.dumps(report, indent=2)+'\n')
 with zipfile.ZipFile(output / 'canva-embedded-assets.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
     for file in source.glob('asset-*.png'):
         archive.write(file, file.name)

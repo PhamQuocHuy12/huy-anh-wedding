@@ -5,7 +5,6 @@ import { copy, wedding, photoForNode } from '../data/wedding';
 import { weddingPhotoStyle } from '../data/photo-crops';
 import { useElementWidth } from '../hooks/useElementWidth';
 import Countdown from './Countdown';
-import StoryCollage from './StoryCollage';
 
 export const nodePosition = (node) => ({
   left: node.left, top: node.top, width: node.width, height: node.height,
@@ -42,12 +41,11 @@ export function ArtworkNode({ node, controls }) {
   if (node.kind === 'text') return <TextNode node={node} />;
   if (node.kind === 'recordLabel') return <RecordLabel node={node} />;
   if (node.kind === 'clock') return <Countdown style={nodePosition(node)} />;
-  if (node.kind === 'standaloneImage') return <StoryCollage className="node" style={nodePosition(node)} />;
   if (node.kind === 'musicButton') return <button type="button" className="node hotspot record-play" style={nodePosition(node)} data-source-id={node.id} aria-label={controls.playing ? 'Tạm dừng nhạc' : 'Phát nhạc'} onClick={controls.toggleMusic}>{controls.playing ? 'Ⅱ' : '▶'}</button>;
   if (node.kind === 'action') {
     const isMusic = node.action === 'music';
     const onClick = node.action === 'photo' ? () => controls.showPhoto(photoForNode(node)) : isMusic ? controls.toggleMusic : node.action === 'open' ? controls.openInvitation : () => controls.navigate(node.action);
-    return <button type="button" className="node hotspot" data-source-id={node.id} data-invitation-action={isMusic ? 'music' : undefined} data-invitation-photo={node.action === 'photo' ? photoForNode(node) : undefined} data-invitation-route={['details','rsvp'].includes(node.action) ? node.action : undefined} style={nodePosition(node)} aria-label={isMusic ? (controls.playing ? 'Tạm dừng nhạc' : 'Phát nhạc') : node.label} aria-pressed={isMusic ? controls.playing : undefined} onClick={onClick} />;
+    return <button type="button" className="node hotspot" data-source-id={node.id} data-invitation-action={isMusic ? 'music' : undefined} data-invitation-photo={node.action === 'photo' ? photoForNode(node) : undefined} data-invitation-route={['details','rsvp','gifts'].includes(node.action) ? node.action : undefined} style={nodePosition(node)} aria-label={isMusic ? (controls.playing ? 'Tạm dừng nhạc' : 'Phát nhạc') : node.label} aria-pressed={isMusic ? controls.playing : undefined} onClick={onClick} />;
   }
   const className = node.id === 'cover-envelope' ? 'cover-envelope' : node.id === 'cover-wax-seal' ? 'cover-seal' : node.id === 'vinyl-disc' ? `vinyl-disc ${controls.playing ? 'playing-disc' : ''}` : '';
   return <CroppedImage node={node} className={className} />;

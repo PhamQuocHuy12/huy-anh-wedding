@@ -8,6 +8,7 @@ import { MobileCover, MobileDetails } from './components/MobilePages';
 import WeddingDetails from './components/WeddingDetails';
 import DesktopStory from './components/DesktopStory';
 import { RsvpPage } from './components/RsvpForm';
+import GiftPage from './components/GiftPage';
 
 function PhotoDialog({ selected, onClose }) {
   const ref = useRef(null);
@@ -76,10 +77,11 @@ export default function App() {
       <section className="view details" hidden={route !== 'details'} data-route-view="details" tabIndex={-1} aria-label="Câu chuyện và thông tin buổi lễ">
         <DesktopStory /><Artwork name="dresscode" controls={controls} /><Artwork name="countdown" controls={controls} /><WeddingDetails /><MobileDetails />
       </section>
-      <section className="view rsvp" hidden={route !== 'rsvp'} data-route-view="rsvp" tabIndex={-1} aria-label="Xác nhận tham dự RSVP"><RsvpPage /></section>
+      <section className="view rsvp" hidden={route !== 'rsvp'} data-route-view="rsvp" tabIndex={-1} aria-label="Xác nhận tham dự"><RsvpPage /></section>
+      <section className="view gifts" hidden={route !== 'gifts'} data-route-view="gifts" tabIndex={-1} aria-label="Gửi quà mừng cưới"><GiftPage /></section>
     </main>
     <nav id="navigation" className="navigation" aria-label="Điều hướng thiệp" hidden={isCover}>
-      {[['invitation', 'Thiệp mời'], ['details', 'Buổi lễ'], ['rsvp', 'RSVP'], ['cover', '×']].map(([name, label]) => <button key={name} type="button" aria-current={route === name ? 'page' : undefined} aria-label={name === 'cover' ? 'Gấp lại lá thư' : undefined} onClick={() => navigate(name)}>{label}</button>)}
+      {[['invitation', 'Thiệp mời'], ['details', 'Buổi lễ'], ['rsvp', 'Xác nhận'], ['gifts', 'Quà mừng'], ['cover', '×']].map(([name, label]) => <button key={name} type="button" aria-current={route === name ? 'page' : undefined} aria-label={name === 'cover' ? 'Gấp lại lá thư' : undefined} onClick={() => navigate(name)}>{label}</button>)}
     </nav>
     <button id="music" type="button" className="music" hidden={isCover} aria-label={playing ? 'Tạm dừng nhạc' : 'Phát nhạc'} aria-pressed={playing} onClick={toggleMusic}>♫</button>
     <audio ref={audio} src={asset(wedding.music)} loop preload="none" onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} />

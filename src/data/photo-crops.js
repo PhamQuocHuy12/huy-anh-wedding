@@ -4,7 +4,6 @@ export const weddingPhotoCrops = {
   weddingPhoto1: { position: '50% 12%' },
   weddingPhoto2: { position: '50% 30%' },
   weddingPhoto3: { position: '50% 42%' },
-  weddingPhoto4: { position: '50% 38%' },
 };
 
 export function weddingPhotoStyle(key) {

@@ -4,6 +4,10 @@ A standalone **React + Vite** website with the desktop invitation and a mobile c
 
 The desktop Love Story gallery follows `Page 1.pdf`: a centered title, two formal portraits, and five Polaroids. Mobile keeps its four-photo collage. Story paragraphs and the subtitle have been removed from both views.
 
+The **Quà mừng** menu item opens the separate `#gifts` page. The existing RSVP page remains separate. The gift page includes the groom's TPBank QR and the bride's BIDV QR, with bank names, account-holder names, account-number copying, and QR downloads. Bank details are in `src/data/gifts.js`; QR assets are registered in `src/data/asset-manifest.json`. Keep account numbers as strings to preserve leading zeros.
+
+Both main invitation collages also include the clickable gold gift plate from the approved `Copy of wedding-bich-phuoc (2).pdf` reference. The gift page follows its olive paper, ivory frame, cherry blossoms, butterfly, and rose controls. The invitation's names, wedding date, personal photos, and RSVP form remain configured independently of the reference artwork.
+
 Live website: [Quốc Huy & Đinh Ánh](https://PhamQuocHuy12.github.io/huy-anh-wedding/).
 
 Repository: [PhamQuocHuy12/huy-anh-wedding](https://github.com/PhamQuocHuy12/huy-anh-wedding). Push changes to `main` to deploy updates automatically through GitHub Actions.
@@ -51,7 +55,8 @@ Edit **`src/data/wedding.js`**:
 | `date`, `time`, `timezoneOffset` | Wedding date, time and countdown target |
 | `lunarDate` | Lunar date text, entered manually |
 | `venue`, `address`, `mapUrl` | Location and map link |
-| `rsvpUrl` | Optional link to a real RSVP form |
+| `rsvpScriptUrl` | Google Apps Script `/exec` URL that saves the existing form to a private Sheet |
+| `rsvpUrl` | Optional external-form fallback |
 | `photos` | Photo asset keys for the three Polaroids |
 | `music`, `waxSeal` | Music and monogram asset keys |
 | `copy` | Cover introduction, invitation wording and page headings |
@@ -68,16 +73,13 @@ public/assets/
     wedding-01.jpg
     wedding-02.jpg
     wedding-03.jpg
-    wedding-04.jpg
+    wedding-06.jpg
     casual-01.jpg
     casual-02.jpg
     casual-03.jpg
     casual-04.jpg
     casual-05.jpg
-  reference/
-    collage-preview.webp
   backgrounds/
-    mobile-floral-background.png
     invitation-vintage-floral.webp
     cover-ivory-drapery.webp
     ...
@@ -119,7 +121,7 @@ The breakpoint is 900px. Mobile and desktop use separate geometry and share the 
 
 ## RSVP behavior
 
-The included form is a **preview**. It validates fields and displays a thank-you message, but does not send or store responses. To collect responses without a backend, set `rsvpUrl` to a real form (for example, your own Google Form). The form is then replaced with a link. GitHub Pages serves static files and does not provide a response database.
+The existing form can save responses into a private Google Sheet through the included Apps Script backend. Follow **[RSVP-SETUP.md](RSVP-SETUP.md)** to create the response sheet in your Google account, deploy the script, and set `rsvpScriptUrl`. Responses are acknowledged only after a successful write, and retries use a stable response ID to avoid duplicate rows. Until configured, the site clearly remains in preview mode and does not claim to have saved responses. The optional `rsvpUrl` setting retains the external-form fallback.
 
 ## Included material
 

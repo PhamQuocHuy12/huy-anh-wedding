@@ -1,15 +1,15 @@
 # Replace the website photos
 
-The nine active photos are in `public/assets/photos/`. Replace a file with your own JPG image using the same filename. The website will keep its frame and layout. Refresh the browser after replacing a file.
+The active photos are in `public/assets/photos/`. Replace a file with your own JPG image using the same filename. The website will keep its frame and layout. Refresh the browser after replacing a file.
 
 Commit and push the replaced file to update the live site. Each production build adds a content version to image URLs, so browsers request the new photo instead of keeping the previous one in their cache. The filenames stay the same.
 
 | Filename | Where it appears |
 | --- | --- |
 | `wedding-01.jpg` | Couple portrait on the main invitation |
-| `wedding-02.jpg` | Portrait on the main invitation and in the Love Story lace frame |
+| `wedding-02.jpg` | Portrait on the main invitation and Love Story lace portrait (first image) |
 | `wedding-03.jpg` | Seated portrait on the main invitation |
-| `wedding-04.jpg` | Love Story oval portrait |
+| `wedding-06.jpg` | Love Story oval portrait (second image) |
 | `casual-01.jpg` | Mobile: top left. Desktop: first Polaroid |
 | `casual-02.jpg` | Mobile: top right. Desktop: second Polaroid |
 | `casual-03.jpg` | Mobile: bottom left. Desktop: third Polaroid |
@@ -43,4 +43,4 @@ Shared frame files are in `public/assets/decorations/`:
 
 Keep a replacement frame's transparent opening in the same position. To use a different photo format or filename, update `src/data/asset-manifest.json`.
 
-The former low-resolution collage is stored separately in `public/assets/reference/collage-preview.webp`; it is not used to display the gallery.
+The gallery renders individual photos and frames, rather than a screenshot of the collage.
