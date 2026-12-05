@@ -548,7 +548,7 @@
       "photo": "weddingPhoto2",
       "objectFit": "cover",
       "sourceId": "LB4kJ07GXVvW2f5v",
-      "photoAsset": "weddingPhoto1"
+      "photoAsset": "weddingPhoto2"
     },
     {
       "id": "rsvp-oval-frame",
@@ -867,7 +867,7 @@
       "photo": "weddingPhoto1",
       "objectFit": "cover",
       "sourceId": "LBwlb17mpgv07YJl",
-      "photoAsset": "weddingPhoto2"
+      "photoAsset": "weddingPhoto3"
     },
     {
       "id": "photo-two-frame",
@@ -912,7 +912,7 @@
       "photo": "weddingPhoto3",
       "objectFit": "cover",
       "sourceId": "LBs86Yf0YSmjL2yC",
-      "photoAsset": "weddingPhoto3"
+      "photoAsset": "weddingPhoto1"
     },
     {
       "id": "invitation-date",
@@ -1000,7 +1000,7 @@
       "objectFit": "cover",
       "action": "photo",
       "label": "Xem ảnh cưới",
-      "photoAsset": "weddingPhoto2"
+      "photoAsset": "weddingPhoto3"
     },
     {
       "id": "photo-two-link",
@@ -1025,7 +1025,7 @@
       "objectFit": "cover",
       "action": "photo",
       "label": "Xem ảnh cưới",
-      "photoAsset": "weddingPhoto3"
+      "photoAsset": "weddingPhoto1"
     },
     {
       "id": "photo-three-link",
@@ -1050,7 +1050,7 @@
       "objectFit": "cover",
       "action": "photo",
       "label": "Xem ảnh cưới",
-      "photoAsset": "weddingPhoto1"
+      "photoAsset": "weddingPhoto2"
     },
     {
       "id": "gift-menu-art",

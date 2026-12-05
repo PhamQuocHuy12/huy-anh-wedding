@@ -6,10 +6,11 @@ Commit and push the replaced file to update the live site. Each production build
 
 | Filename | Where it appears |
 | --- | --- |
-| `wedding-01.jpg` | Couple portrait on the main invitation |
-| `wedding-02.jpg` | Portrait on the main invitation and Love Story lace portrait (first image) |
-| `wedding-03.jpg` | Seated portrait on the main invitation |
-| `wedding-06.jpg` | Love Story oval portrait (second image) |
+| `wedding-01.jpg` | Main invitation: upper-right photo (map 1), desktop and mobile |
+| `wedding-02.jpg` | Main invitation: left photo (map 2), desktop and mobile |
+| `wedding-03.jpg` | Main invitation: lower-right photo (map 3), desktop and mobile |
+| `wedding-04.jpg` | Love Story: rectangular lace portrait (map 4), desktop and mobile |
+| `wedding-05.jpg` | Love Story: oval portrait (map 5), desktop and mobile |
 | `casual-01.jpg` | Mobile: top left. Desktop: first Polaroid |
 | `casual-02.jpg` | Mobile: top right. Desktop: second Polaroid |
 | `casual-03.jpg` | Mobile: bottom left. Desktop: third Polaroid |

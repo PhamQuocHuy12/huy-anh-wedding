@@ -50,7 +50,7 @@ for (const e of flatten(mobile.elements)) {
   if (n.id === 'invitation-names') n.contentKey = 'mobileInvitationNames';
   if (n.id === 'ceremony-bunny') n.asset = 'ceremonyBunnyPair';
   if (n.photo) {
-    n.photoAsset = n.id.startsWith('photo-one-') ? 'weddingPhoto2' : n.id.startsWith('photo-two-') ? 'weddingPhoto3' : 'weddingPhoto1';
+    n.photoAsset = n.id.startsWith('photo-one-') ? 'weddingPhoto3' : n.id.startsWith('photo-two-') ? 'weddingPhoto1' : 'weddingPhoto2';
   }
   const count=counts.get(n.id)||0; counts.set(n.id,count+1);
   if(count) n.id+=`-${count+1}`;

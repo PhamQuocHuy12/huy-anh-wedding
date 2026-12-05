@@ -50,7 +50,7 @@
       "height": 480,
       "transform": "matrix(0.52968748 -0.00000000 -0.00000000 0.52968748 260.94661073 165.43743411)",
       "kind": "portrait",
-      "photoAsset": "weddingPhoto2"
+      "photoAsset": "weddingPhoto4"
     },
     {
       "asset": "instantPhotoFrame",
@@ -74,7 +74,7 @@
       "height": 576,
       "transform": "matrix(0.52860422 -0.00000000 -0.00000000 0.52767840 510.97269355 137.59085207)",
       "kind": "portrait",
-      "photoAsset": "weddingPhoto6"
+      "photoAsset": "weddingPhoto5"
     },
     {
       "asset": "blossomSpray",

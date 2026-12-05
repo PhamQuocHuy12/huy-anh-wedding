@@ -76,12 +76,12 @@ export default function StoryCollage({ className = '', style }) {
     <defs><clipPath id={id}><ellipse cx="114.5" cy="163" rx="67.5" ry="99" /></clipPath></defs>
     <image href={asset('pinkLily')} x="327" y="55" width="145" height="205" transform="rotate(12 400 158)" />
     <g transform="translate(19 20) rotate(-12 97.5 146)">
-      <PortraitPhoto assetKey="weddingPhoto2" x={31} y={28} width={135} height={233} />
+      <PortraitPhoto assetKey="weddingPhoto4" x={31} y={28} width={135} height={233} />
       <image href={asset('lacePortraitFrame')} width="195" height="292" />
     </g>
     <image href={asset('blossomSpray')} x="145" y="15" width="110" height="110" transform="rotate(-10 200 70)" />
     <g transform="translate(223 169) rotate(8 115 153)">
-      <PortraitPhoto assetKey="weddingPhoto6" x={47} y={64} width={135} height={198} clipPath={`url(#${id})`} />
+      <PortraitPhoto assetKey="weddingPhoto5" x={47} y={64} width={135} height={198} clipPath={`url(#${id})`} />
       <image href={asset('ovalPortraitFrame')} width="230" height="307" />
     </g>
     <image href={asset('bunnyHeartSticker')} x="4" y="235" width="82" height="84" transform="rotate(-12 45 277)" />

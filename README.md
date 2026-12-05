@@ -73,7 +73,8 @@ public/assets/
     wedding-01.jpg
     wedding-02.jpg
     wedding-03.jpg
-    wedding-06.jpg
+    wedding-04.jpg
+    wedding-05.jpg
     casual-01.jpg
     casual-02.jpg
     casual-03.jpg

@@ -2,7 +2,7 @@
 
 The manifest in `src/data/asset-manifest.json` is the runtime source of truth. Paths below are relative to `public/`.
 
-For photo replacement, start with [PHOTO-GUIDE.md](PHOTO-GUIDE.md). Active photographs use the generic filenames `wedding-01.jpg`, `wedding-02.jpg`, `wedding-03.jpg`, and `wedding-06.jpg` and `casual-01.jpg` through `casual-05.jpg`.
+For photo replacement, start with [PHOTO-GUIDE.md](PHOTO-GUIDE.md). Active photographs use the generic filenames `wedding-01.jpg` through `wedding-05.jpg` and `casual-01.jpg` through `casual-05.jpg`.
 
 The desktop gallery also uses `cupid-kitten.webp` and `kiss-sticker.webp`, extracted with transparency from `Page 1.pdf`, plus the original `bunny-heart-sticker.webp` decoration. The mobile gallery is unchanged.
 
@@ -84,7 +84,8 @@ Prompt used:
 | `weddingPhoto1` | `assets/photos/wedding-01.jpg` |
 | `weddingPhoto2` | `assets/photos/wedding-02.jpg` |
 | `weddingPhoto3` | `assets/photos/wedding-03.jpg` |
-| `weddingPhoto6` | `assets/photos/wedding-06.jpg` |
+| `weddingPhoto4` | `assets/photos/wedding-04.jpg` |
+| `weddingPhoto5` | `assets/photos/wedding-05.jpg` |
 
 ## Gift-page reference artwork
 
