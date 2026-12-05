@@ -93,7 +93,7 @@ public/assets/
     ...
   fonts/
   music/
-    wedding-background-music.mp3
+    moi-duyen-vang.mp3
   favicon.svg
 ```
 

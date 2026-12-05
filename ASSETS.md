@@ -79,7 +79,7 @@ Prompt used:
 | `rsvpIvoryPaper` | `assets/backgrounds/rsvp-ivory-paper.webp` |
 | `storyBlushPaper` | `assets/backgrounds/story-blush-paper.webp` |
 | `vinylRecord` | `assets/decorations/vinyl-record.webp` |
-| `weddingBackgroundMusic` | `assets/music/wedding-background-music.mp3` |
+| `weddingBackgroundMusic` | `assets/music/moi-duyen-vang.mp3` |
 | `weddingBunniesLineArt` | `assets/decorations/wedding-bunnies-line-art.webp` |
 | `weddingPhoto1` | `assets/photos/wedding-01.jpg` |
 | `weddingPhoto2` | `assets/photos/wedding-02.jpg` |
