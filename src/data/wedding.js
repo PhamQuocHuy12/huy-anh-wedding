@@ -13,6 +13,12 @@ export const wedding = {
   venue: 'Nhà hàng Thúy Nga Plaza',
   address: '463 Đội Cấn, Ngọc Hà, Hà Nội',
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Th%C3%BAy%20Nga%20Plaza%2C%20463%20%C4%90%E1%BB%99i%20C%E1%BA%A5n%2C%20Ng%E1%BB%8Dc%20H%C3%A0%2C%20H%C3%A0%20N%E1%BB%99i',
+  // Location only: the bride's family shares the date and time directly with guests.
+  brideLocation: {
+    venue: 'Tại tư gia',
+    address: 'Khu Văn Phú 4, thôn Sai Nga, xã Cẩm Khê, tỉnh Phú Thọ',
+    mapUrl: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Khu Văn Phú 4, thôn Sai Nga, xã Cẩm Khê, tỉnh Phú Thọ'),
+  },
   // Deploy apps-script/Code.gs, then paste its /exec URL here. See RSVP-SETUP.md.
   rsvpScriptUrl: 'https://script.google.com/macros/s/AKfycbwsCdBGVOiGlVqeUKuQSJsH1SWOITmB2bFqCaQHi9pxjDpqi5fmwga34iW8WmtHxad5/exec',
   // Optional external-form fallback. Leave empty to keep the designed form.
