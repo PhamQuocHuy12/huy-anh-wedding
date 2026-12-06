@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { asset } from './data/assets';
 import { copy, wedding, dateText } from './data/wedding';
 import { useHashRoute } from './hooks/useHashRoute';
+import { useMobileLayout } from './hooks/useMobileLayout';
 import Artwork from './components/Artwork';
 import MobileCollage from './components/MobileCollage';
 import { MobileCover, MobileDetails } from './components/MobilePages';
@@ -25,12 +26,14 @@ function PhotoDialog({ selected, onClose }) {
 
 export default function App() {
   const [route, navigate] = useHashRoute();
+  const mobile = useMobileLayout();
   const [playing, setPlaying] = useState(false);
   const [selectedPhoto, setSelectedPhoto] = useState(null);
   const [opening, setOpening] = useState(false);
   const [toast, setToast] = useState('');
   const audio = useRef(null);
   const openingTimer = useRef(null);
+  const rsvpDraft = useRef({});
 
   useEffect(() => {
     document.title = `${wedding.groomShort} & ${wedding.brideShort} · ${dateText.dotted}`;
@@ -39,6 +42,7 @@ export default function App() {
     return () => clearTimeout(openingTimer.current);
   }, []);
   useEffect(() => {
+    setSelectedPhoto(null);
     window.scrollTo(0, 0);
     document.querySelector(`[data-route-view="${route}"]`)?.focus({ preventScroll: true });
     if (route === 'cover') audio.current.pause();
@@ -68,17 +72,17 @@ export default function App() {
   return <>
     <a className="skip" href="#invitation">Đến thiệp mời</a>
     <main id="app">
-      <section className={`view cover ${opening ? 'cover-opening' : ''}`} hidden={!isCover} data-route-view="cover" tabIndex={-1} aria-label="Mở thiệp cưới">
-        <Artwork name="cover" controls={controls} /><MobileCover onOpen={openInvitation} />
-      </section>
-      <section className="view invitation" hidden={route !== 'invitation'} data-route-view="invitation" tabIndex={-1} aria-label={`Thiệp mời ${wedding.groomShort} và ${wedding.brideShort}`}>
-        <Artwork name="invitation" controls={controls} /><MobileCollage controls={controls} />
-      </section>
-      <section className="view details" hidden={route !== 'details'} data-route-view="details" tabIndex={-1} aria-label="Câu chuyện và thông tin buổi lễ">
-        <DesktopStory /><Artwork name="dresscode" controls={controls} /><Artwork name="countdown" controls={controls} /><WeddingDetails /><MobileDetails />
-      </section>
-      <section className="view rsvp" hidden={route !== 'rsvp'} data-route-view="rsvp" tabIndex={-1} aria-label="Xác nhận tham dự"><RsvpPage /></section>
-      <section className="view gifts" hidden={route !== 'gifts'} data-route-view="gifts" tabIndex={-1} aria-label="Gửi quà mừng cưới"><GiftPage /></section>
+      {isCover && <section className={`view cover ${opening ? 'cover-opening' : ''}`} data-route-view="cover" tabIndex={-1} aria-label="Mở thiệp cưới">
+        {mobile ? <MobileCover onOpen={openInvitation} /> : <Artwork name="cover" controls={controls} />}
+      </section>}
+      {route === 'invitation' && <section className="view invitation" data-route-view="invitation" tabIndex={-1} aria-label={`Thiệp mời ${wedding.groomShort} và ${wedding.brideShort}`}>
+        {mobile ? <MobileCollage controls={controls} /> : <Artwork name="invitation" controls={controls} />}
+      </section>}
+      {route === 'details' && <section className="view details" data-route-view="details" tabIndex={-1} aria-label="Câu chuyện và thông tin buổi lễ">
+        {mobile ? <MobileDetails /> : <><DesktopStory /><Artwork name="dresscode" controls={controls} /><Artwork name="countdown" controls={controls} /><WeddingDetails /></>}
+      </section>}
+      {route === 'rsvp' && <section className="view rsvp" data-route-view="rsvp" tabIndex={-1} aria-label="Xác nhận tham dự"><RsvpPage draft={rsvpDraft.current} /></section>}
+      {route === 'gifts' && <section className="view gifts" data-route-view="gifts" tabIndex={-1} aria-label="Gửi quà mừng cưới"><GiftPage /></section>}
     </main>
     <nav id="navigation" className="navigation" aria-label="Điều hướng thiệp" hidden={isCover}>
       {[['invitation', 'Thiệp mời'], ['details', 'Buổi lễ'], ['rsvp', 'Xác nhận'], ['gifts', 'Quà mừng'], ['cover', '×']].map(([name, label]) => <button key={name} type="button" aria-current={route === name ? 'page' : undefined} aria-label={name === 'cover' ? 'Gấp lại lá thư' : undefined} onClick={() => navigate(name)}>{label}</button>)}

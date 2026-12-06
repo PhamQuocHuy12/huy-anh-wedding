@@ -2,6 +2,8 @@
 
 A standalone **React + Vite** website with the desktop invitation and a mobile composition matching the latest Canva export, `Mobile Main Menu (3).pdf`. Includes local artwork, Vietnamese fonts, music, photo viewer, countdown, and RSVP preview.
 
+Only the active route and its mobile or desktop layout mount at a time. Photos have a maximum 1,600-pixel long edge; offscreen HTML images load lazily, and the mobile SVG story collage mounts shortly before it enters view. Music and the RSVP draft stay in memory across page switches. See `PHOTO-GUIDE.md` for replacement-photo export settings.
+
 The desktop Love Story gallery follows `Page 1.pdf`: a centered title, two formal portraits, and five Polaroids. Mobile keeps its four-photo collage. Story paragraphs and the subtitle have been removed from both views.
 
 The **Quà mừng** menu item opens the separate `#gifts` page. The existing RSVP page remains separate. The gift page includes the groom's TPBank QR and the bride's BIDV QR, with bank names, account-holder names, account-number copying, and QR downloads. Bank details are in `src/data/gifts.js`; QR assets are registered in `src/data/asset-manifest.json`. Keep account numbers as strings to preserve leading zeros.
@@ -30,6 +32,20 @@ npm run preview
 ```
 
 The build creates `dist/`. Open it through a web server, rather than double-clicking its HTML file.
+
+## Publish on Vercel
+
+Import `PhamQuocHuy12/huy-anh-wedding` into Vercel and use the project name `huy-anh-wedding`. Select the folder containing `package.json` as the root directory and Node.js 24.x. The included `vercel.json` selects Vite, installs dependencies with `npm ci`, checks assets and RSVP behavior, and builds the site into `dist/`.
+
+The intended production address is `https://huy-anh-wedding.vercel.app`, subject to availability. Hash routes and relative assets already support this address. No environment variables are required for the frontend. Connecting the GitHub repository enables automatic deployments from `main`.
+
+Before accepting RSVPs on the new domain, open the existing Google Apps Script project and set **Project Settings → Script properties → `RSVP_ALLOWED_ORIGINS`** to:
+
+```text
+https://phamquochuy12.github.io,https://huy-anh-wedding.vercel.app
+```
+
+Preserve any other origins you still use. This is a live backend property; editing the local Apps Script file does not change it. If Vercel assigns a different production domain, use that exact origin instead. Verify the published invitation, gifts page, music and RSVP receipt before sharing the link.
 
 ## Publish on GitHub Pages
 

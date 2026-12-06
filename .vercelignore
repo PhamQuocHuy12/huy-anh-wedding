@@ -1,0 +1,12 @@
+.git/
+.github/
+.vercel/
+node_modules/
+dist/
+output/
+tmp/
+.playwright-mcp/
+.env
+.env.*
+*.local
+npm-debug.log*

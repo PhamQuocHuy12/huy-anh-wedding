@@ -68,7 +68,7 @@ export function PortraitPhoto({ assetKey, ...geometry }) {
   return <FramedPhoto {...geometry} assetKey={assetKey} position={weddingPhotoCrops[assetKey]?.position} />;
 }
 
-// Keep the photographs as separate, full-resolution files instead of enlarging
+// Keep the photographs as separate, web-sized files instead of enlarging
 // the old 100 × 170 screenshot of the whole collage.
 export default function StoryCollage({ className = '', style }) {
   const id = useId();

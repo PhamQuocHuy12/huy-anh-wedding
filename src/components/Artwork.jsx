@@ -16,7 +16,7 @@ function CroppedImage({ node, className = '', background = false }) {
   const imageKey = node.id?.includes('wax-seal') ? wedding.waxSeal : photoForNode(node);
   return (
     <div className={`media-crop ${background ? 'background-image' : 'node'} ${className}`} data-source-id={node.id} style={{ ...nodePosition(node), ...(background ? { inset: 0 } : {}), ...(node.shape === 'ellipse' ? { borderRadius: '50%' } : {}), ...(node.shape === 'diamond' ? { clipPath: 'polygon(50% 0,100% 50%,50% 100%,0 50%)' } : {}) }}>
-      <img src={asset(imageKey)} alt="" draggable={false} style={node.photo ? weddingPhotoStyle(imageKey) : { left: crop.left, top: crop.top, width: crop.width, height: crop.height, objectFit: node.objectFit || 'fill', transform: `rotate(${crop.rotation || 0}deg) scale(${node.flipX ? -1 : 1},${node.flipY ? -1 : 1})` }} />
+      <img src={asset(imageKey)} alt="" loading={background || node.id?.startsWith('cover-') ? 'eager' : 'lazy'} decoding="async" draggable={false} style={node.photo ? weddingPhotoStyle(imageKey) : { left: crop.left, top: crop.top, width: crop.width, height: crop.height, objectFit: node.objectFit || 'fill', transform: `rotate(${crop.rotation || 0}deg) scale(${node.flipX ? -1 : 1},${node.flipY ? -1 : 1})` }} />
     </div>
   );
 }

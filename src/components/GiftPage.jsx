@@ -55,7 +55,7 @@ export default function GiftPage() {
       </div>
       <div className="gift-divider"><Heart /></div>
       <p className="gift-thanks">Sự hiện diện và tình cảm của bạn<br />là món quà quý nhất.</p>
-      <img className="gift-bunnies" src={asset('weddingBunniesLineArt')} alt="" />
+      <img className="gift-bunnies" src={asset('weddingBunniesLineArt')} loading="lazy" decoding="async" alt="" />
     </article>
     <p className="gift-footnote">HUY &amp; ÁNH · CẢM ƠN BẠN VÌ ĐÃ YÊU THƯƠNG</p>
   </div>;
