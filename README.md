@@ -71,7 +71,7 @@ Edit **`src/data/wedding.js`**:
 | `date`, `time`, `timezoneOffset` | Wedding date, time and countdown target |
 | `lunarDate` | Lunar date text, entered manually |
 | `venue`, `address`, `mapUrl` | Location and map link |
-| `brideLocation` | Separate bride's family venue, address and map link; no date or time is shown for this location |
+| `brideLocation` | Separate bride's family date, time, venue, address and map link |
 | `rsvpScriptUrl` | Google Apps Script `/exec` URL that saves the existing form to a private Sheet |
 | `rsvpUrl` | Optional external-form fallback |
 | `photos` | Photo asset keys for the three Polaroids |

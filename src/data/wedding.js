@@ -13,8 +13,10 @@ export const wedding = {
   venue: 'Nhà hàng Thúy Nga Plaza',
   address: '463 Đội Cấn, Ngọc Hà, Hà Nội',
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Th%C3%BAy%20Nga%20Plaza%2C%20463%20%C4%90%E1%BB%99i%20C%E1%BA%A5n%2C%20Ng%E1%BB%8Dc%20H%C3%A0%2C%20H%C3%A0%20N%E1%BB%99i',
-  // Location only: the bride's family shares the date and time directly with guests.
+  // The bride's family celebration takes place the afternoon before the wedding.
   brideLocation: {
+    date: '2026-12-19',
+    time: '16:00',
     venue: 'Tại tư gia',
     address: 'Khu Văn Phú 4, thôn Sai Nga, xã Cẩm Khê, tỉnh Phú Thọ',
     mapUrl: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Khu Văn Phú 4, thôn Sai Nga, xã Cẩm Khê, tỉnh Phú Thọ'),
@@ -34,12 +36,16 @@ export const wedding = {
 };
 
 const weekdays = ['Chủ nhật', 'Thứ hai', 'Thứ ba', 'Thứ tư', 'Thứ năm', 'Thứ sáu', 'Thứ bảy'];
-const [year, month, day] = wedding.date.split('-');
-export const dateText = {
-  weekday: weekdays[new Date(`${wedding.date}T12:00:00Z`).getUTCDay()],
-  dashed: `${day}-${month}-${year}`,
-  dotted: `${day}.${month}.${year}`,
-};
+function formatDate(date) {
+  const [year, month, day] = date.split('-');
+  return {
+    weekday: weekdays[new Date(`${date}T12:00:00Z`).getUTCDay()],
+    dashed: `${day}-${month}-${year}`,
+    dotted: `${day}.${month}.${year}`,
+  };
+}
+export const dateText = formatDate(wedding.date);
+export const brideDateText = wedding.brideLocation?.date ? formatDate(wedding.brideLocation.date) : null;
 
 export const copy = {
   coverNames: `${wedding.groomShort} & ${wedding.brideShort}`,

@@ -1,4 +1,4 @@
-import { copy, dateText, wedding, safeHttps } from '../data/wedding';
+import { copy, dateText, brideDateText, wedding, safeHttps } from '../data/wedding';
 
 export default function WeddingDetails() {
   const map = safeHttps(wedding.mapUrl);
@@ -23,6 +23,9 @@ export default function WeddingDetails() {
         </article>
         {brideLocation && <article className="event-location event-location-bride" aria-label="Địa điểm nhà gái">
           <h3>Địa điểm nhà gái</h3>
+          {brideLocation.time && <p className="event-time">{brideLocation.time}</p>}
+          {brideDateText && <p className="event-date">{brideDateText.weekday} · {brideDateText.dotted}</p>}
+          {(brideLocation.time || brideDateText) && <div className="event-divider" />}
           <p className="event-venue">{brideLocation.venue}</p>
           <p className="event-address">{brideLocation.address}</p>
           {brideMap && <a className="event-map" href={brideMap} target="_blank" rel="noopener noreferrer">Bản đồ nhà gái</a>}
