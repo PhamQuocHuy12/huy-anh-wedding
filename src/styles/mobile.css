@@ -247,6 +247,23 @@
   width:44px;
   height:44px}
 
+  /* Keep playback static on phones. Music must not add continuously animated
+     layers to the scaled collage while the embedded browser is scrolling. */
+  .playing-disc,.music[aria-pressed=true]{
+  animation:none}
+
+  .music[aria-pressed=true]{
+  background:var(--rose)}
+
+  /* A solid navigation surface avoids re-blurring the collage on every scroll. */
+  .navigation{
+  background:var(--ivory);
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none}
+
+  .hotspot:hover{
+  filter:none}
+
   .toast{
   bottom:calc(84px + env(safe-area-inset-bottom));
   font-size:16px}
